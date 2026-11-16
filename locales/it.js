@@ -76,5 +76,12 @@
   "pk.genre": "Strategia · Tower Defense",
   "gg.tagline": "Si combatte in automatico: la vittoria dipende dal manager!",
   "gg.genre": "Strategia · GDR manageriale",
-  "gg.rating": "PEGI 12"
+  "gg.rating": "PEGI 12",
+  "hs.img": "https://play-lh.googleusercontent.com/HCEgO5mlg_DcY8OVkX9xFH-5p57DwaK0zH3fr3AlIR8EXxpPzcQkve0csqZqWNTls1DO_Yntryv0x9CQXD4LOQ=w1052-h592",
+  "hs.title": "Eroe Fionda: Vola, eroe",
+  "hs.tagline": "Tendi, lancia e colpisci!",
+  "hs.desc": "Tendi la fionda al massimo e lancia in cielo il tuo eroe in sella! Abbatti i mostri in volo e carica i boss di 19 regioni con 6 classi e 60 cavalcature.",
+  "hs.genre": "Casual · Azione",
+  "tag.action": "Azione",
+  "tag.collection": "Collezione"
 };

@@ -76,5 +76,12 @@
   "pk.genre": "Strategy · Tower Defense",
   "gg.tagline": "Automatic ang laban, pero ang panalo ay nasa manager!",
   "gg.genre": "Strategy · Manager RPG",
-  "gg.rating": "Para sa 12 Pataas"
+  "gg.rating": "Para sa 12 Pataas",
+  "hs.img": "https://play-lh.googleusercontent.com/HCEgO5mlg_DcY8OVkX9xFH-5p57DwaK0zH3fr3AlIR8EXxpPzcQkve0csqZqWNTls1DO_Yntryv0x9CQXD4LOQ=w1052-h592",
+  "hs.title": "Bayaning Tirador: Lumipad ka",
+  "hs.tagline": "Hatakin, ibato, at tagain!",
+  "hs.desc": "Hatakin nang todo ang tirador at ipadala sa langit ang bayani mong nakasakay! Tagain ang mga halimaw habang lumilipad at sugurin ang mga boss ng 19 na rehiyon gamit ang 6 na klase at 60 sasakyan.",
+  "hs.genre": "Kaswal · Aksyon",
+  "tag.action": "Aksyon",
+  "tag.collection": "Koleksyon"
 };

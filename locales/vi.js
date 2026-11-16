@@ -76,5 +76,12 @@
   "pk.genre": "Chiến thuật · Thủ thành",
   "gg.tagline": "Chiến đấu tự động — chiến thắng nằm ở quản lý!",
   "gg.genre": "Chiến thuật · RPG quản lý",
-  "gg.rating": "Từ 12 tuổi"
+  "gg.rating": "Từ 12 tuổi",
+  "hs.img": "https://play-lh.googleusercontent.com/HCEgO5mlg_DcY8OVkX9xFH-5p57DwaK0zH3fr3AlIR8EXxpPzcQkve0csqZqWNTls1DO_Yntryv0x9CQXD4LOQ=w1052-h592",
+  "hs.title": "Ná Thun Anh Hùng: Bay Lên Nào",
+  "hs.tagline": "Kéo, bắn và chém!",
+  "hs.desc": "Kéo căng ná thun và bắn anh hùng cưỡi thú lên trời! Vừa bay vừa chém quái vật, rồi lao vào trùm của 19 vùng đất với 6 lớp nhân vật và 60 thú cưỡi.",
+  "hs.genre": "Giải trí · Hành động",
+  "tag.action": "Hành động",
+  "tag.collection": "Sưu tầm"
 };

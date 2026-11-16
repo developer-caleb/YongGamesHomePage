@@ -76,5 +76,12 @@
   "pk.genre": "วางแผน · ทาวเวอร์ดีเฟนซ์",
   "gg.tagline": "สู้กันอัตโนมัติ ชัยชนะอยู่ที่ผู้จัดการ!",
   "gg.genre": "วางแผน · RPG ผู้จัดการ",
-  "gg.rating": "12 ปีขึ้นไป"
+  "gg.rating": "12 ปีขึ้นไป",
+  "hs.img": "https://play-lh.googleusercontent.com/HCEgO5mlg_DcY8OVkX9xFH-5p57DwaK0zH3fr3AlIR8EXxpPzcQkve0csqZqWNTls1DO_Yntryv0x9CQXD4LOQ=w1052-h592",
+  "hs.title": "ฮีโร่หนังสติ๊ก: บินไปเลยฮีโร่",
+  "hs.tagline": "ง้าง ยิง แล้วฟันให้กระจาย!",
+  "hs.desc": "ง้างหนังสติ๊กให้สุดแล้วยิงฮีโร่ที่ขี่พาหนะขึ้นฟ้า! ฟันมอนสเตอร์ระหว่างบิน แล้วพุ่งชนบอสใน 19 พื้นที่ด้วย 6 คลาสและพาหนะ 60 แบบ",
+  "hs.genre": "แคชชวล · แอ็กชัน",
+  "tag.action": "แอ็กชัน",
+  "tag.collection": "สะสม"
 };

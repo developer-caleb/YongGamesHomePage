@@ -76,5 +76,12 @@
   "pk.genre": "전략 · 타워 디펜스",
   "gg.tagline": "싸움은 자동, 승리는 감독의 판단에 달렸다!",
   "gg.genre": "전략 · 매니저 RPG",
-  "gg.rating": "12세 이상"
+  "gg.rating": "12세 이상",
+  "hs.img": "https://play-lh.googleusercontent.com/HwuLS36JU9DQAAe_HlnFO1B1XP7bp5uMB2auvujJiJDbNgxpEw_lFfCGSR8JxwO3FBKUgXQrMxdchI0B6KyCWgc=w1052-h592",
+  "hs.title": "용사 새총 발사 키우기: 날아라 히어로",
+  "hs.tagline": "당겨서 쏘고, 날아가며 벤다!",
+  "hs.desc": "새총을 한껏 당겨 탈것 탄 용사를 하늘로 쏘아 올리세요! 날아가며 몬스터를 베고, 클래스 6종과 탈것 60종으로 19개 지역의 보스에게 돌진해요.",
+  "hs.genre": "캐주얼 · 액션",
+  "tag.action": "액션",
+  "tag.collection": "수집"
 };

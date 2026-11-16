@@ -76,5 +76,12 @@
   "pk.genre": "استراتيجية · دفاع الأبراج",
   "gg.tagline": "القتال تلقائي، والنصر بيد المدير!",
   "gg.genre": "استراتيجية · RPG إدارة",
-  "gg.rating": "12 عامًا فأكثر"
+  "gg.rating": "12 عامًا فأكثر",
+  "hs.img": "https://play-lh.googleusercontent.com/HCEgO5mlg_DcY8OVkX9xFH-5p57DwaK0zH3fr3AlIR8EXxpPzcQkve0csqZqWNTls1DO_Yntryv0x9CQXD4LOQ=w1052-h592",
+  "hs.title": "مقلاع البطل: طر يا بطل",
+  "hs.tagline": "اسحب، أطلق، واضرب!",
+  "hs.desc": "اسحب المقلاع إلى أقصاه وأطلق بطلك الراكب نحو السماء! اضرب الوحوش أثناء الطيران واندفع نحو زعماء 19 منطقة مع 6 فئات و60 مطية.",
+  "hs.genre": "كاجوال · أكشن",
+  "tag.action": "أكشن",
+  "tag.collection": "جمع"
 };

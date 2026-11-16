@@ -76,5 +76,12 @@
   "pk.genre": "Estrategia · Defensa de torres",
   "gg.tagline": "¡El combate es automático, la victoria depende del mánager!",
   "gg.genre": "Estrategia · RPG de gestión",
-  "gg.rating": "Para mayores de 12 años"
+  "gg.rating": "Para mayores de 12 años",
+  "hs.img": "https://play-lh.googleusercontent.com/HCEgO5mlg_DcY8OVkX9xFH-5p57DwaK0zH3fr3AlIR8EXxpPzcQkve0csqZqWNTls1DO_Yntryv0x9CQXD4LOQ=w1052-h592",
+  "hs.title": "Héroe Tirachinas: Vuela, héroe",
+  "hs.tagline": "¡Tensa, dispara y corta!",
+  "hs.desc": "¡Tensa el tirachinas al máximo y lanza a tu héroe montado hacia el cielo! Corta monstruos en pleno vuelo y embiste a los jefes de 19 regiones con 6 clases y 60 monturas.",
+  "hs.genre": "Casual · Acción",
+  "tag.action": "Acción",
+  "tag.collection": "Colección"
 };

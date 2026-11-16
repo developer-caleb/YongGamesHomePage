@@ -76,5 +76,12 @@
   "pk.genre": "स्ट्रैटेजी · टावर डिफ़ेंस",
   "gg.tagline": "लड़ाई ऑटोमैटिक है — जीत मैनेजर के हाथ में!",
   "gg.genre": "स्ट्रैटेजी · मैनेजर RPG",
-  "gg.rating": "12+ उम्र के लिए"
+  "gg.rating": "12+ उम्र के लिए",
+  "hs.img": "https://play-lh.googleusercontent.com/HCEgO5mlg_DcY8OVkX9xFH-5p57DwaK0zH3fr3AlIR8EXxpPzcQkve0csqZqWNTls1DO_Yntryv0x9CQXD4LOQ=w1052-h592",
+  "hs.title": "हीरो गुलेल: उड़ जा हीरो",
+  "hs.tagline": "खींचो, छोड़ो और काटो!",
+  "hs.desc": "गुलेल को पूरा खींचकर सवारी पर बैठे हीरो को आसमान में उड़ाओ! उड़ते हुए राक्षसों को काटो और 6 क्लास व 60 सवारियों के साथ 19 इलाकों के बॉस पर धावा बोलो।",
+  "hs.genre": "कैज़ुअल · एक्शन",
+  "tag.action": "एक्शन",
+  "tag.collection": "संग्रह"
 };

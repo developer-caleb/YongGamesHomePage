@@ -76,5 +76,12 @@
   "pk.genre": "策略 · 塔防",
   "gg.tagline": "战斗全自动，胜负看教练的决策！",
   "gg.genre": "策略 · 经营 RPG",
-  "gg.rating": "12岁以上"
+  "gg.rating": "12岁以上",
+  "hs.img": "https://play-lh.googleusercontent.com/HCEgO5mlg_DcY8OVkX9xFH-5p57DwaK0zH3fr3AlIR8EXxpPzcQkve0csqZqWNTls1DO_Yntryv0x9CQXD4LOQ=w1052-h592",
+  "hs.title": "勇者弹弓：飞吧英雄",
+  "hs.tagline": "拉弓、发射、一路斩！",
+  "hs.desc": "把弹弓拉到最满，将骑着坐骑的勇者射向天空！边飞边斩杀怪物，用6种职业和60种坐骑冲向19个地区的首领。",
+  "hs.genre": "休闲 · 动作",
+  "tag.action": "动作",
+  "tag.collection": "收集"
 };

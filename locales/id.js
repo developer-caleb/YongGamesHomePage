@@ -76,5 +76,12 @@
   "pk.genre": "Strategi · Tower Defense",
   "gg.tagline": "Bertarung otomatis, kemenangan ada di tangan manajer!",
   "gg.genre": "Strategi · RPG Manajer",
-  "gg.rating": "Usia 12+"
+  "gg.rating": "Usia 12+",
+  "hs.img": "https://play-lh.googleusercontent.com/HCEgO5mlg_DcY8OVkX9xFH-5p57DwaK0zH3fr3AlIR8EXxpPzcQkve0csqZqWNTls1DO_Yntryv0x9CQXD4LOQ=w1052-h592",
+  "hs.title": "Ketapel Pahlawan: Terbanglah",
+  "hs.tagline": "Tarik, luncurkan, dan tebas!",
+  "hs.desc": "Tarik ketapel sekuat-kuatnya dan luncurkan pahlawan berkendaraanmu ke langit! Tebas monster sambil terbang dan terjang bos di 19 wilayah dengan 6 kelas dan 60 tunggangan.",
+  "hs.genre": "Kasual · Aksi",
+  "tag.action": "Aksi",
+  "tag.collection": "Koleksi"
 };

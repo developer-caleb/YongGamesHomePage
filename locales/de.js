@@ -76,5 +76,12 @@
   "pk.genre": "Strategie · Tower Defense",
   "gg.tagline": "Gekämpft wird automatisch – der Sieg liegt beim Manager!",
   "gg.genre": "Strategie · Manager-RPG",
-  "gg.rating": "USK ab 12"
+  "gg.rating": "USK ab 12",
+  "hs.img": "https://play-lh.googleusercontent.com/HCEgO5mlg_DcY8OVkX9xFH-5p57DwaK0zH3fr3AlIR8EXxpPzcQkve0csqZqWNTls1DO_Yntryv0x9CQXD4LOQ=w1052-h592",
+  "hs.title": "Helden-Schleuder: Flieg, Held",
+  "hs.tagline": "Spannen, abschießen, zuschlagen!",
+  "hs.desc": "Spann die Schleuder bis zum Anschlag und schieß deinen reitenden Helden in den Himmel! Schlag im Flug Monster nieder und stürm mit 6 Klassen und 60 Reittieren auf die Bosse von 19 Welten zu.",
+  "hs.genre": "Casual · Action",
+  "tag.action": "Action",
+  "tag.collection": "Sammeln"
 };

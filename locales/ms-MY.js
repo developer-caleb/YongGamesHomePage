@@ -76,5 +76,12 @@
   "pk.genre": "Strategi · Tower Defense",
   "gg.tagline": "Bertarung secara automatik, kemenangan bergantung pada pengurus!",
   "gg.genre": "Strategi · RPG Pengurus",
-  "gg.rating": "Umur 12 Tahun ke Atas"
+  "gg.rating": "Umur 12 Tahun ke Atas",
+  "hs.img": "https://play-lh.googleusercontent.com/HCEgO5mlg_DcY8OVkX9xFH-5p57DwaK0zH3fr3AlIR8EXxpPzcQkve0csqZqWNTls1DO_Yntryv0x9CQXD4LOQ=w1052-h592",
+  "hs.title": "Wira Lastik: Terbanglah Wira",
+  "hs.tagline": "Tarik, lancar dan tetak!",
+  "hs.desc": "Tarik lastik sepenuhnya dan lancarkan wira yang menunggang tunggangan ke langit! Tetak raksasa sambil terbang dan rempuh bos di 19 wilayah dengan 6 kelas dan 60 tunggangan.",
+  "hs.genre": "Kasual · Aksi",
+  "tag.action": "Aksi",
+  "tag.collection": "Koleksi"
 };

@@ -76,5 +76,12 @@
   "pk.genre": "Strategie · Tower Defense",
   "gg.tagline": "Vechten gaat vanzelf – de overwinning ligt bij de manager!",
   "gg.genre": "Strategie · Manager-RPG",
-  "gg.rating": "PEGI 12"
+  "gg.rating": "PEGI 12",
+  "hs.img": "https://play-lh.googleusercontent.com/HCEgO5mlg_DcY8OVkX9xFH-5p57DwaK0zH3fr3AlIR8EXxpPzcQkve0csqZqWNTls1DO_Yntryv0x9CQXD4LOQ=w1052-h592",
+  "hs.title": "Katapultheld: Vlieg, held",
+  "hs.tagline": "Span, lanceer en hak erop los!",
+  "hs.desc": "Span de katapult tot het uiterste en lanceer je held op zijn rijdier de lucht in! Hak monsters neer tijdens je vlucht en storm op de bazen van 19 gebieden af met 6 klassen en 60 rijdieren.",
+  "hs.genre": "Casual · Actie",
+  "tag.action": "Actie",
+  "tag.collection": "Verzamelen"
 };

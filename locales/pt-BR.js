@@ -76,5 +76,12 @@
   "pk.genre": "Estratégia · Tower defense",
   "gg.tagline": "A luta é automática, a vitória depende do gerente!",
   "gg.genre": "Estratégia · RPG de gerenciamento",
-  "gg.rating": "12 anos"
+  "gg.rating": "12 anos",
+  "hs.img": "https://play-lh.googleusercontent.com/HCEgO5mlg_DcY8OVkX9xFH-5p57DwaK0zH3fr3AlIR8EXxpPzcQkve0csqZqWNTls1DO_Yntryv0x9CQXD4LOQ=w1052-h592",
+  "hs.title": "Herói Estilingue: Voe, herói",
+  "hs.tagline": "Puxe, lance e corte!",
+  "hs.desc": "Puxe o estilingue ao máximo e lance seu herói montado para o céu! Corte monstros em pleno voo e avance contra os chefes de 19 regiões com 6 classes e 60 montarias.",
+  "hs.genre": "Casual · Ação",
+  "tag.action": "Ação",
+  "tag.collection": "Coleção"
 };

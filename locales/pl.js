@@ -76,5 +76,12 @@
   "pk.genre": "Strategia · Tower Defense",
   "gg.tagline": "Walka toczy się sama – zwycięstwo zależy od menedżera!",
   "gg.genre": "Strategia · Menedżerskie RPG",
-  "gg.rating": "Od 12 lat"
+  "gg.rating": "Od 12 lat",
+  "hs.img": "https://play-lh.googleusercontent.com/HCEgO5mlg_DcY8OVkX9xFH-5p57DwaK0zH3fr3AlIR8EXxpPzcQkve0csqZqWNTls1DO_Yntryv0x9CQXD4LOQ=w1052-h592",
+  "hs.title": "Bohater z procy: Leć wysoko",
+  "hs.tagline": "Napnij, wystrzel i tnij!",
+  "hs.desc": "Napnij procę do oporu i wystrzel bohatera na wierzchowcu w niebo! Tnij potwory w locie i szarżuj na bossów z 19 krain, korzystając z 6 klas i 60 wierzchowców.",
+  "hs.genre": "Casual · Akcja",
+  "tag.action": "Akcja",
+  "tag.collection": "Kolekcjonowanie"
 };

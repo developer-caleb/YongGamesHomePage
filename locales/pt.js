@@ -76,5 +76,12 @@
   "pk.genre": "Estratégia · Defesa de torres",
   "gg.tagline": "O combate é automático, a vitória depende do gestor!",
   "gg.genre": "Estratégia · RPG de gestão",
-  "gg.rating": "Para maiores de 12 anos"
+  "gg.rating": "Para maiores de 12 anos",
+  "hs.img": "https://play-lh.googleusercontent.com/HCEgO5mlg_DcY8OVkX9xFH-5p57DwaK0zH3fr3AlIR8EXxpPzcQkve0csqZqWNTls1DO_Yntryv0x9CQXD4LOQ=w1052-h592",
+  "hs.title": "Herói Fisga: Voa, herói",
+  "hs.tagline": "Puxa, dispara e corta!",
+  "hs.desc": "Puxa a fisga até ao limite e lança o teu herói montado para o céu! Corta monstros em pleno voo e carrega contra os chefes de 19 regiões com 6 classes e 60 montadas.",
+  "hs.genre": "Casual · Ação",
+  "tag.action": "Ação",
+  "tag.collection": "Coleção"
 };

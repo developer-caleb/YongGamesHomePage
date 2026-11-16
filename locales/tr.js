@@ -76,5 +76,12 @@
   "pk.genre": "Strateji · Kule Savunma",
   "gg.tagline": "Savaş otomatik, zafer menajerin elinde!",
   "gg.genre": "Strateji · Menajerlik RPG",
-  "gg.rating": "12 yaş ve üzeri"
+  "gg.rating": "12 yaş ve üzeri",
+  "hs.img": "https://play-lh.googleusercontent.com/HCEgO5mlg_DcY8OVkX9xFH-5p57DwaK0zH3fr3AlIR8EXxpPzcQkve0csqZqWNTls1DO_Yntryv0x9CQXD4LOQ=w1052-h592",
+  "hs.title": "Sapanlı Kahraman: Uç, kahraman",
+  "hs.tagline": "Ger, fırlat ve biç!",
+  "hs.desc": "Sapanı sonuna kadar ger ve bineğindeki kahramanını gökyüzüne fırlat! Uçarken canavarları biç; 6 sınıf ve 60 binekle 19 bölgenin patronlarına hücum et.",
+  "hs.genre": "Gündelik · Aksiyon",
+  "tag.action": "Aksiyon",
+  "tag.collection": "Koleksiyon"
 };

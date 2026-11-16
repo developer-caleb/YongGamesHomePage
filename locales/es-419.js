@@ -76,5 +76,12 @@
   "pk.genre": "Estrategia · Defensa de torres",
   "gg.tagline": "¡La pelea es automática, la victoria depende del mánager!",
   "gg.genre": "Estrategia · RPG de administración",
-  "gg.rating": "Apto para mayores de 12 años"
+  "gg.rating": "Apto para mayores de 12 años",
+  "hs.img": "https://play-lh.googleusercontent.com/HCEgO5mlg_DcY8OVkX9xFH-5p57DwaK0zH3fr3AlIR8EXxpPzcQkve0csqZqWNTls1DO_Yntryv0x9CQXD4LOQ=w1052-h592",
+  "hs.title": "Héroe Resortera: Vuela, héroe",
+  "hs.tagline": "¡Estira, dispara y corta!",
+  "hs.desc": "¡Estira la resortera al máximo y lanza a tu héroe montado hacia el cielo! Corta monstruos en pleno vuelo y embiste a los jefes de 19 regiones con 6 clases y 60 monturas.",
+  "hs.genre": "Casual · Acción",
+  "tag.action": "Acción",
+  "tag.collection": "Colección"
 };

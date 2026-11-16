@@ -76,5 +76,12 @@
   "pk.genre": "策略 · 塔防",
   "gg.tagline": "打鬥全自動，贏唔贏就睇領隊點部署！",
   "gg.genre": "策略 · 經營 RPG",
-  "gg.rating": "適合12歲或以上"
+  "gg.rating": "適合12歲或以上",
+  "hs.img": "https://play-lh.googleusercontent.com/HCEgO5mlg_DcY8OVkX9xFH-5p57DwaK0zH3fr3AlIR8EXxpPzcQkve0csqZqWNTls1DO_Yntryv0x9CQXD4LOQ=w1052-h592",
+  "hs.title": "勇者彈弓：飛吧英雄",
+  "hs.tagline": "拉弓、發射、一路斬！",
+  "hs.desc": "把彈弓拉到最盡，將騎著坐騎的勇者射上天空！邊飛邊斬殺怪物，用6種職業和60款坐騎衝向19個地區的首領。",
+  "hs.genre": "休閒 · 動作",
+  "tag.action": "動作",
+  "tag.collection": "收集"
 };

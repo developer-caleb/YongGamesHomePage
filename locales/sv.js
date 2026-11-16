@@ -76,5 +76,12 @@
   "pk.genre": "Strategi · Tower Defense",
   "gg.tagline": "Striderna sker automatiskt – segern hänger på managern!",
   "gg.genre": "Strategi · Manager-RPG",
-  "gg.rating": "PEGI 12"
+  "gg.rating": "PEGI 12",
+  "hs.img": "https://play-lh.googleusercontent.com/HCEgO5mlg_DcY8OVkX9xFH-5p57DwaK0zH3fr3AlIR8EXxpPzcQkve0csqZqWNTls1DO_Yntryv0x9CQXD4LOQ=w1052-h592",
+  "hs.title": "Slangbellehjälten: Flyg högt",
+  "hs.tagline": "Spänn, skjut och hugg!",
+  "hs.desc": "Spänn slangbellan fullt och skjut upp din ridande hjälte i himlen! Hugg ner monster i flykten och storma bossarna i 19 världar med 6 klasser och 60 riddjur.",
+  "hs.genre": "Casual · Action",
+  "tag.action": "Action",
+  "tag.collection": "Samla"
 };

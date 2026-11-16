@@ -76,5 +76,12 @@
   "pk.genre": "ストラテジー · タワーディフェンス",
   "gg.tagline": "戦いはオート、勝利のカギは監督の采配！",
   "gg.genre": "ストラテジー · 監督RPG",
-  "gg.rating": "12歳以上対象"
+  "gg.rating": "12歳以上対象",
+  "hs.img": "https://play-lh.googleusercontent.com/HCEgO5mlg_DcY8OVkX9xFH-5p57DwaK0zH3fr3AlIR8EXxpPzcQkve0csqZqWNTls1DO_Yntryv0x9CQXD4LOQ=w1052-h592",
+  "hs.title": "勇者スリング: 飛べヒーロー",
+  "hs.tagline": "引いて、飛ばして、斬りまくれ！",
+  "hs.desc": "スリングを思いきり引いて、騎乗した勇者を空へ打ち上げよう！飛びながらモンスターを斬り、6つのクラスと60種の乗り物で19の地域のボスに突撃！",
+  "hs.genre": "カジュアル · アクション",
+  "tag.action": "アクション",
+  "tag.collection": "コレクション"
 };

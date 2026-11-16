@@ -76,5 +76,12 @@
   "pk.genre": "Стратегия · Tower Defense",
   "gg.tagline": "Бой идёт сам — победа зависит от менеджера!",
   "gg.genre": "Стратегия · RPG-менеджер",
-  "gg.rating": "12+"
+  "gg.rating": "12+",
+  "hs.img": "https://play-lh.googleusercontent.com/HCEgO5mlg_DcY8OVkX9xFH-5p57DwaK0zH3fr3AlIR8EXxpPzcQkve0csqZqWNTls1DO_Yntryv0x9CQXD4LOQ=w1052-h592",
+  "hs.title": "Герой из рогатки: Лети, герой",
+  "hs.tagline": "Натягивай, стреляй и руби!",
+  "hs.desc": "Натяни рогатку до упора и запусти героя верхом на питомце в небо! Руби монстров в полёте и бросайся на боссов 19 регионов с 6 классами и 60 ездовыми питомцами.",
+  "hs.genre": "Казуальная · Экшен",
+  "tag.action": "Экшен",
+  "tag.collection": "Коллекция"
 };

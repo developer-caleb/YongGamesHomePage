@@ -76,5 +76,12 @@
   "pk.genre": "Strategy · Tower defense",
   "gg.tagline": "The fighting is automatic — victory is up to the manager!",
   "gg.genre": "Strategy · Manager RPG",
-  "gg.rating": "Ages 12+"
+  "gg.rating": "Ages 12+",
+  "hs.img": "https://play-lh.googleusercontent.com/HCEgO5mlg_DcY8OVkX9xFH-5p57DwaK0zH3fr3AlIR8EXxpPzcQkve0csqZqWNTls1DO_Yntryv0x9CQXD4LOQ=w1052-h592",
+  "hs.title": "Hero Sling: Fly, Hero",
+  "hs.tagline": "Pull back, launch, and slash!",
+  "hs.desc": "Pull the slingshot all the way and launch your mounted hero into the sky! Slash monsters as you fly, and charge bosses across 19 worlds with 6 classes and 60 mounts.",
+  "hs.genre": "Casual · Action",
+  "tag.action": "Action",
+  "tag.collection": "Collecting"
 };

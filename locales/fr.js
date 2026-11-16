@@ -76,5 +76,12 @@
   "pk.genre": "Stratégie · Tower Defense",
   "gg.tagline": "Le combat est automatique, la victoire dépend du manager !",
   "gg.genre": "Stratégie · RPG de gestion",
-  "gg.rating": "PEGI 12"
+  "gg.rating": "PEGI 12",
+  "hs.img": "https://play-lh.googleusercontent.com/HCEgO5mlg_DcY8OVkX9xFH-5p57DwaK0zH3fr3AlIR8EXxpPzcQkve0csqZqWNTls1DO_Yntryv0x9CQXD4LOQ=w1052-h592",
+  "hs.title": "Héros Lance-Pierre : Vole haut",
+  "hs.tagline": "Tends, lance et tranche !",
+  "hs.desc": "Tends le lance-pierre à fond et propulse ton héros monté dans le ciel ! Tranche les monstres en plein vol et fonce sur les boss de 19 régions avec 6 classes et 60 montures.",
+  "hs.genre": "Casual · Action",
+  "tag.action": "Action",
+  "tag.collection": "Collection"
 };
