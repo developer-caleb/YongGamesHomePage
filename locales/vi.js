@@ -1,7 +1,7 @@
 // vi 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["vi"] = {
   "meta.title": "YongGames | Studio Game Indie",
-  "meta.description": "YongGames là studio game indie chuyên làm những tựa game vui đến mức bạn cứ muốn \"thêm một ván nữa thôi\". Game nổi bật: Typing Clash và Đừng Xem Quảng Cáo.",
+  "meta.description": "YongGames là studio game indie chuyên làm những tựa game vui đến mức bạn cứ muốn \"thêm một ván nữa thôi\". Game nổi bật: Typing Clash, Quản Lý Hội Đấu Sĩ, Đừng Xem Quảng Cáo, Puzzle Duel, Thủ Thành Poker May Mắn, Ná Thun Anh Hùng: Bay Lên Nào, Lucky Slayer.",
   "brand": "YongGames",
   "nav.home": "Trang chủ YongGames",
   "nav.games": "Trò chơi",

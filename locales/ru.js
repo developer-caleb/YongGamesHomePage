@@ -1,7 +1,7 @@
 // ru 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["ru"] = {
   "meta.title": "YongGames | Инди-студия игр",
-  "meta.description": "YongGames — инди-студия, которая делает весёлые игры из серии «ну ещё один разок!». Наши хиты: Typing Clash и «Не смотри рекламу».",
+  "meta.description": "YongGames — инди-студия, которая делает весёлые игры из серии «ну ещё один разок!». Наши хиты: Typing Clash, Гильдия гладиаторов: Менеджер, Не смотри рекламу, Puzzle Duel, Башня удачи: Покер Defense, Герой из рогатки: Лети, герой, Lucky Slayer.",
   "brand": "YongGames",
   "nav.home": "Главная YongGames",
   "nav.games": "Игры",

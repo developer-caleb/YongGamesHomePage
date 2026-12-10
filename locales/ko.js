@@ -1,7 +1,7 @@
 // ko 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["ko"] = {
-  "meta.title": "용게임즈 | YongGames",
-  "meta.description": "용게임즈(YongGames)는 한 판만 더 하고 싶어지는 즐거운 게임을 만드는 인디 게임 스튜디오입니다. 대표작 Typing Clash, 광고를 보지 마세요.",
+  "meta.title": "용게임즈 YongGames | 인디 게임 스튜디오",
+  "meta.description": "용게임즈(YongGames)는 한 판만 더 하고 싶어지는 즐거운 게임을 만드는 인디 게임 스튜디오입니다. 대표작: Typing Clash, 검투사 길드 키우기, 광고를 보지 마세요, Puzzle Duel, 운빨 탑 포커 디펜스, 용사 새총 발사 키우기: 날아라 히어로, 운빨 용사 키우기.",
   "brand": "용게임즈",
   "nav.home": "용게임즈 홈",
   "nav.games": "게임",

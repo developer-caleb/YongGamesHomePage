@@ -1,7 +1,7 @@
 // en-SG 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["en-SG"] = {
   "meta.title": "YongGames | Indie Game Studio",
-  "meta.description": "YongGames is an indie game studio making fun games that keep you saying \"just one more round.\" Featured titles: Typing Clash and Don't Watch Ads.",
+  "meta.description": "YongGames is an indie game studio making fun games that keep you saying \"just one more round.\" Featured titles: Typing Clash, Gladiator Guild Manager, Don't Watch Ads, Puzzle Duel, Lucky Tower Poker Defense, Hero Sling: Fly, Hero, Lucky Slayer.",
   "brand": "YongGames",
   "nav.home": "YongGames home",
   "nav.games": "Games",

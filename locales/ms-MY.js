@@ -1,7 +1,7 @@
 // ms-MY 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["ms-MY"] = {
   "meta.title": "YongGames | Studio Permainan Indie",
-  "meta.description": "YongGames ialah studio permainan indie yang menghasilkan game seronok sampai anda asyik kata \"satu round lagi!\" Game pilihan: Typing Clash dan Jangan Tengok Iklan.",
+  "meta.description": "YongGames ialah studio permainan indie yang menghasilkan game seronok sampai anda asyik kata \"satu round lagi!\" Game pilihan: Typing Clash, Gladiator Guild Manager, Jangan Tengok Iklan, Puzzle Duel, Lucky Tower Poker Defense, Wira Lastik: Terbanglah Wira, Lucky Slayer.",
   "brand": "YongGames",
   "nav.home": "Laman utama YongGames",
   "nav.games": "Game",

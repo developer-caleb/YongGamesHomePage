@@ -1,7 +1,7 @@
 // th 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["th"] = {
   "meta.title": "YongGames | สตูดิโอเกมอินดี้",
-  "meta.description": "YongGames คือสตูดิโอเกมอินดี้ที่สร้างเกมสนุกๆ ชวนให้พูดว่า \"อีกตาเดียวน่า!\" ผลงานเด่น: Typing Clash และ อย่าดูโฆษณา",
+  "meta.description": "YongGames คือสตูดิโอเกมอินดี้ที่สร้างเกมสนุกๆ ชวนให้พูดว่า \"อีกตาเดียวน่า!\" ผลงานเด่น: Typing Clash, ผู้จัดการกิลด์กลาดิเอเตอร์, อย่าดูโฆษณา, Puzzle Duel, ลัคกี้ทาวเวอร์ โป๊กเกอร์ดีเฟนซ์, ฮีโร่หนังสติ๊ก: บินไปเลยฮีโร่, Lucky Slayer",
   "brand": "YongGames",
   "nav.home": "หน้าแรก YongGames",
   "nav.games": "เกม",

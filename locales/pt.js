@@ -1,7 +1,7 @@
 // pt 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["pt"] = {
   "meta.title": "YongGames | Estúdio de jogos indie",
-  "meta.description": "A YongGames é um estúdio indie que cria jogos divertidos daqueles que te fazem dizer \"só mais uma partida!\". Destaques: Typing Clash e Não Vejas Anúncios.",
+  "meta.description": "A YongGames é um estúdio indie que cria jogos divertidos daqueles que te fazem dizer \"só mais uma partida!\". Destaques: Typing Clash, Gestor da Guilda de Gladiadores, Não Vejas Anúncios, Puzzle Duel, Póquer da Sorte: Defesa de Torres, Herói Fisga: Voa, herói, Lucky Slayer.",
   "brand": "YongGames",
   "nav.home": "Página inicial da YongGames",
   "nav.games": "Jogos",

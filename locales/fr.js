@@ -1,7 +1,7 @@
 // fr 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["fr"] = {
   "meta.title": "YongGames | Studio de jeux indé",
-  "meta.description": "YongGames est un studio de jeux indé qui crée des jeux fun qui donnent envie de dire « allez, encore une partie ». Nos titres phares : Typing Clash et Ne regarde pas les pubs.",
+  "meta.description": "YongGames est un studio de jeux indé qui crée des jeux fun qui donnent envie de dire « allez, encore une partie ». Nos titres phares : Typing Clash, Gladiator Guild Manager, Ne regarde pas les pubs, Puzzle Duel, Lucky Tower : Poker Defense, Héros Lance-Pierre : Vole haut, Lucky Slayer.",
   "brand": "YongGames",
   "nav.home": "Accueil YongGames",
   "nav.games": "Jeux",

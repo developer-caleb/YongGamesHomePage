@@ -1,7 +1,7 @@
 // ar 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["ar"] = {
   "meta.title": "YongGames | استوديو ألعاب مستقل",
-  "meta.description": "YongGames استوديو ألعاب مستقل يصنع ألعابًا ممتعة تجعلك تقول «جولة واحدة بعد!». أبرز ألعابنا: Typing Clash و«لا تشاهد الإعلانات».",
+  "meta.description": "YongGames استوديو ألعاب مستقل يصنع ألعابًا ممتعة تجعلك تقول «جولة واحدة بعد!». أبرز ألعابنا: Typing Clash، مدير نقابة المجالدين، لا تشاهد الإعلانات، Puzzle Duel، دفاع برج البوكر المحظوظ، مقلاع البطل: طر يا بطل، Lucky Slayer.",
   "brand": "YongGames",
   "nav.home": "الصفحة الرئيسية لـ YongGames",
   "nav.games": "الألعاب",

@@ -1,7 +1,7 @@
 // tr 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["tr"] = {
   "meta.title": "YongGames | Bağımsız Oyun Stüdyosu",
-  "meta.description": "YongGames, \"bir el daha!\" dedirten eğlenceli oyunlar yapan bağımsız bir oyun stüdyosu. Öne çıkan oyunlar: Typing Clash ve Reklam İzleme.",
+  "meta.description": "YongGames, \"bir el daha!\" dedirten eğlenceli oyunlar yapan bağımsız bir oyun stüdyosu. Öne çıkan oyunlar: Typing Clash, Gladyatör Loncası Yöneticisi, Reklam İzleme, Puzzle Duel, Şanslı Kule Poker Savunması, Sapanlı Kahraman: Uç, kahraman, Lucky Slayer.",
   "brand": "YongGames",
   "nav.home": "YongGames ana sayfa",
   "nav.games": "Oyunlar",

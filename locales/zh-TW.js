@@ -1,7 +1,7 @@
 // zh-TW 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["zh-TW"] = {
   "meta.title": "YongGames | 獨立遊戲工作室",
-  "meta.description": "YongGames 是一間獨立遊戲工作室，專做讓人忍不住「再玩一局」的好玩遊戲。代表作：Typing Clash、《別看廣告》。",
+  "meta.description": "YongGames 是一間獨立遊戲工作室，專做讓人忍不住「再玩一局」的好玩遊戲。代表作：Typing Clash、培育劍鬥士公會、別看廣告、Puzzle Duel、好運塔防：撲克守衛戰、勇者彈弓：飛吧英雄、歐皇勇者。",
   "brand": "YongGames",
   "nav.home": "YongGames 首頁",
   "nav.games": "遊戲",

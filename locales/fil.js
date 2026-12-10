@@ -1,7 +1,7 @@
 // fil 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["fil"] = {
   "meta.title": "YongGames | Indie Game Studio",
-  "meta.description": "Ang YongGames ay isang indie game studio na gumagawa ng masasayang laro na mapapasabi ka ng \"isa pang round!\" Mga tampok na laro: Typing Clash at Huwag Manood ng Ads.",
+  "meta.description": "Ang YongGames ay isang indie game studio na gumagawa ng masasayang laro na mapapasabi ka ng \"isa pang round!\" Mga tampok na laro: Typing Clash, Gladiator Guild Manager, Huwag Manood ng Ads, Puzzle Duel, Lucky Tower Poker Defense, Bayaning Tirador: Lumipad ka, Lucky Slayer.",
   "brand": "YongGames",
   "nav.home": "Home ng YongGames",
   "nav.games": "Mga Laro",

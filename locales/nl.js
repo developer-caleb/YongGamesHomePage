@@ -1,7 +1,7 @@
 // nl 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["nl"] = {
   "meta.title": "YongGames | Indie-gamestudio",
-  "meta.description": "YongGames is een indie-gamestudio die leuke games maakt waarbij je steeds zegt: \"nog één potje.\" Uitgelichte titels: Typing Clash en Kijk geen reclame.",
+  "meta.description": "YongGames is een indie-gamestudio die leuke games maakt waarbij je steeds zegt: \"nog één potje.\" Uitgelichte titels: Typing Clash, Gladiatorengilde Manager, Kijk geen reclame, Puzzle Duel, Lucky Tower Poker Defense, Katapultheld: Vlieg, held, Lucky Slayer.",
   "brand": "YongGames",
   "nav.home": "YongGames home",
   "nav.games": "Games",

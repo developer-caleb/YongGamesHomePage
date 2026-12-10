@@ -1,7 +1,7 @@
 // sv 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["sv"] = {
   "meta.title": "YongGames | Indiespelstudio",
-  "meta.description": "YongGames är en indiespelstudio som gör roliga spel som får dig att säga \"bara en runda till\". Utvalda titlar: Typing Clash och Titta inte på reklam.",
+  "meta.description": "YongGames är en indiespelstudio som gör roliga spel som får dig att säga \"bara en runda till\". Utvalda titlar: Typing Clash, Gladiatorgillet Manager, Titta inte på reklam, Puzzle Duel, Lyckotornet: Poker Defense, Slangbellehjälten: Flyg högt, Lucky Slayer.",
   "brand": "YongGames",
   "nav.home": "YongGames startsida",
   "nav.games": "Spel",

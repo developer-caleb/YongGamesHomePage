@@ -1,7 +1,7 @@
 // hi 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["hi"] = {
   "meta.title": "YongGames | इंडी गेम स्टूडियो",
-  "meta.description": "YongGames एक इंडी गेम स्टूडियो है जो ऐसे मज़ेदार गेम बनाता है कि आप कहेंगे \"बस एक राउंड और!\" हमारे खास गेम: Typing Clash और विज्ञापन मत देखो।",
+  "meta.description": "YongGames एक इंडी गेम स्टूडियो है जो ऐसे मज़ेदार गेम बनाता है कि आप कहेंगे \"बस एक राउंड और!\" हमारे खास गेम: Typing Clash, ग्लेडिएटर गिल्ड मैनेजर, विज्ञापन मत देखो, Puzzle Duel, लकी टावर पोकर डिफ़ेंस, हीरो गुलेल: उड़ जा हीरो, Lucky Slayer।",
   "brand": "YongGames",
   "nav.home": "YongGames होम",
   "nav.games": "गेम्स",

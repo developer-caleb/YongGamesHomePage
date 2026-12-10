@@ -1,7 +1,7 @@
 // de 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["de"] = {
   "meta.title": "YongGames | Indie-Gamestudio",
-  "meta.description": "YongGames ist ein Indie-Gamestudio, das spaßige Spiele macht, bei denen du immer wieder sagst: „Nur noch eine Runde!“ Unsere Highlights: Typing Clash und Schau keine Werbung.",
+  "meta.description": "YongGames ist ein Indie-Gamestudio, das spaßige Spiele macht, bei denen du immer wieder sagst: „Nur noch eine Runde!“ Unsere Highlights: Typing Clash, Gladiatorengilde Manager, Schau keine Werbung, Puzzle Duel, Glücksturm Poker Defense, Helden-Schleuder: Flieg, Held, Lucky Slayer.",
   "brand": "YongGames",
   "nav.home": "YongGames Startseite",
   "nav.games": "Spiele",

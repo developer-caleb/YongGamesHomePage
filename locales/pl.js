@@ -1,7 +1,7 @@
 // pl 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["pl"] = {
   "meta.title": "YongGames | Niezależne studio gier",
-  "meta.description": "YongGames to niezależne studio tworzące wesołe gry, przy których mówisz „jeszcze tylko jedna runda!”. Nasze tytuły: Typing Clash i Nie oglądaj reklam.",
+  "meta.description": "YongGames to niezależne studio tworzące wesołe gry, przy których mówisz „jeszcze tylko jedna runda!”. Nasze tytuły: Typing Clash, Gildia Gladiatorów: Manager, Nie oglądaj reklam, Puzzle Duel, Szczęśliwa Wieża: Poker Defense, Bohater z procy: Leć wysoko, Lucky Slayer.",
   "brand": "YongGames",
   "nav.home": "Strona główna YongGames",
   "nav.games": "Gry",

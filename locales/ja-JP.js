@@ -1,7 +1,7 @@
 // ja-JP 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["ja-JP"] = {
   "meta.title": "YongGames | インディーゲームスタジオ",
-  "meta.description": "YongGamesは「あと1回だけ！」が止まらない、楽しいゲームを作るインディーゲームスタジオです。代表作：Typing Clash、広告を見ないで。",
+  "meta.description": "YongGamesは「あと1回だけ！」が止まらない、楽しいゲームを作るインディーゲームスタジオです。代表作：Typing Clash、剣闘士ギルド育成、広告を見ないで、Puzzle Duel、運ゲー塔ポーカーディフェンス、勇者スリング: 飛べヒーロー、豪運勇者。",
   "brand": "YongGames",
   "nav.home": "YongGames ホーム",
   "nav.games": "ゲーム",
