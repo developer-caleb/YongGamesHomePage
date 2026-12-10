@@ -83,5 +83,13 @@
   "hs.desc": "Tarik lastik sepenuhnya dan lancarkan wira yang menunggang tunggangan ke langit! Tetak raksasa sambil terbang dan rempuh bos di 19 wilayah dengan 6 kelas dan 60 tunggangan.",
   "hs.genre": "Kasual · Aksi",
   "tag.action": "Aksi",
-  "tag.collection": "Koleksi"
+  "tag.collection": "Koleksi",
+  "lh.title": "Lucky Slayer",
+  "lh.tagline": "Satu pukulan jackpot menerangi skrin!",
+  "lh.desc": "Pilih kelas dan bina wira anda sendiri! Wira memburu secara automatik dan melancarkan pukulan jackpot sehingga x30. Dengan 6 kenaikan kerjaya, gacha kelengkapan dan kelahiran semula, anda terus kuat walaupun tiada di dalam permainan.",
+  "lh.genre": "RPG Santai",
+  "tag.idle": "Santai",
+  "lh.s1": "./assets/games/luckyhero/en_1.jpg",
+  "lh.s2": "./assets/games/luckyhero/en_2.jpg",
+  "lh.s3": "./assets/games/luckyhero/en_3.jpg"
 };

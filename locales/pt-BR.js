@@ -83,5 +83,13 @@
   "hs.desc": "Puxe o estilingue ao máximo e lance seu herói montado para o céu! Corte monstros em pleno voo e avance contra os chefes de 19 regiões com 6 classes e 60 montarias.",
   "hs.genre": "Casual · Ação",
   "tag.action": "Ação",
-  "tag.collection": "Coleção"
+  "tag.collection": "Coleção",
+  "lh.title": "Lucky Slayer",
+  "lh.tagline": "Um golpe jackpot ilumina a tela!",
+  "lh.desc": "Escolha uma classe e crie seu próprio herói! Ele caça no automático e dá golpes jackpot de até x30. Com 6 evoluções de classe, gacha de equipamentos e renascimentos, você fica mais forte mesmo quando não está jogando.",
+  "lh.genre": "RPG idle",
+  "tag.idle": "Idle",
+  "lh.s1": "./assets/games/luckyhero/en_1.jpg",
+  "lh.s2": "./assets/games/luckyhero/en_2.jpg",
+  "lh.s3": "./assets/games/luckyhero/en_3.jpg"
 };

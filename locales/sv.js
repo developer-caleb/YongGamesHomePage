@@ -83,5 +83,13 @@
   "hs.desc": "Spänn slangbellan fullt och skjut upp din ridande hjälte i himlen! Hugg ner monster i flykten och storma bossarna i 19 världar med 6 klasser och 60 riddjur.",
   "hs.genre": "Casual · Action",
   "tag.action": "Action",
-  "tag.collection": "Samla"
+  "tag.collection": "Samla",
+  "lh.title": "Lucky Slayer",
+  "lh.tagline": "Ett jackpottslag får skärmen att lysa!",
+  "lh.desc": "Välj en klass och bygg upp din egen hjälte! Hjälten jagar automatiskt och delar ut jackpottslag upp till x30. Med 6 klassuppgraderingar, utrustningsgacha och återfödelser blir du starkare även när du inte spelar.",
+  "lh.genre": "Idle-RPG",
+  "tag.idle": "Idle",
+  "lh.s1": "./assets/games/luckyhero/en_1.jpg",
+  "lh.s2": "./assets/games/luckyhero/en_2.jpg",
+  "lh.s3": "./assets/games/luckyhero/en_3.jpg"
 };

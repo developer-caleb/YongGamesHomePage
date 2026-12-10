@@ -83,5 +83,13 @@
   "hs.desc": "새총을 한껏 당겨 탈것 탄 용사를 하늘로 쏘아 올리세요! 날아가며 몬스터를 베고, 클래스 6종과 탈것 60종으로 19개 지역의 보스에게 돌진해요.",
   "hs.genre": "캐주얼 · 액션",
   "tag.action": "액션",
-  "tag.collection": "수집"
+  "tag.collection": "수집",
+  "lh.title": "운빨 용사 키우기",
+  "lh.tagline": "잭팟 일격 한 방에 화면이 번쩍!",
+  "lh.desc": "클래스를 골라 나만의 용사를 키우세요! 용사가 알아서 사냥하고, 최대 30배 잭팟 일격이 터져요. 6차 전직, 장비 뽑기, 환생으로 접속하지 않아도 계속 강해집니다.",
+  "lh.genre": "방치형 RPG",
+  "tag.idle": "방치형",
+  "lh.s1": "./assets/games/luckyhero/ko_1.jpg",
+  "lh.s2": "./assets/games/luckyhero/ko_2.jpg",
+  "lh.s3": "./assets/games/luckyhero/ko_3.jpg"
 };

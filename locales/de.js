@@ -83,5 +83,13 @@
   "hs.desc": "Spann die Schleuder bis zum Anschlag und schieß deinen reitenden Helden in den Himmel! Schlag im Flug Monster nieder und stürm mit 6 Klassen und 60 Reittieren auf die Bosse von 19 Welten zu.",
   "hs.genre": "Casual · Action",
   "tag.action": "Action",
-  "tag.collection": "Sammeln"
+  "tag.collection": "Sammeln",
+  "lh.title": "Lucky Slayer",
+  "lh.tagline": "Ein Jackpot-Treffer lässt den Bildschirm aufleuchten!",
+  "lh.desc": "Wähle eine Klasse und zieh deinen eigenen Helden groß! Er jagt automatisch und landet Jackpot-Treffer bis x30. Mit 6 Klassenaufstiegen, Ausrüstungs-Gacha und Wiedergeburt wirst du stärker, auch wenn du offline bist.",
+  "lh.genre": "Idle-RPG",
+  "tag.idle": "Idle",
+  "lh.s1": "./assets/games/luckyhero/en_1.jpg",
+  "lh.s2": "./assets/games/luckyhero/en_2.jpg",
+  "lh.s3": "./assets/games/luckyhero/en_3.jpg"
 };

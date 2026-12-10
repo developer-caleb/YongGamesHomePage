@@ -83,5 +83,13 @@
   "hs.desc": "Pull the slingshot all the way and launch your mounted hero into the sky! Slash monsters as you fly, and charge bosses across 19 worlds with 6 classes and 60 mounts.",
   "hs.genre": "Casual · Action",
   "tag.action": "Action",
-  "tag.collection": "Collecting"
+  "tag.collection": "Collecting",
+  "lh.title": "Lucky Slayer",
+  "lh.tagline": "One jackpot hit lights up the screen!",
+  "lh.desc": "Pick a class and raise your own hero! Your hero hunts on autopilot and lands jackpot hits up to x30. With 6 job advancements, gear gacha and rebirths, you keep getting stronger even while you're away.",
+  "lh.genre": "Idle RPG",
+  "tag.idle": "Idle",
+  "lh.s1": "./assets/games/luckyhero/en_1.jpg",
+  "lh.s2": "./assets/games/luckyhero/en_2.jpg",
+  "lh.s3": "./assets/games/luckyhero/en_3.jpg"
 };

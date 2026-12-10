@@ -83,5 +83,13 @@
   "hs.desc": "スリングを思いきり引いて、騎乗した勇者を空へ打ち上げよう！飛びながらモンスターを斬り、6つのクラスと60種の乗り物で19の地域のボスに突撃！",
   "hs.genre": "カジュアル · アクション",
   "tag.action": "アクション",
-  "tag.collection": "コレクション"
+  "tag.collection": "コレクション",
+  "lh.title": "豪運勇者",
+  "lh.tagline": "ジャックポット一撃で画面がピカッ！",
+  "lh.desc": "クラスを選んで自分だけの勇者を育てよう！勇者が自動で狩りをして、最大30倍のジャックポット一撃が炸裂。6次転職、装備ガチャ、転生で、ログインしていない間もどんどん強くなります。",
+  "lh.genre": "放置系RPG",
+  "tag.idle": "放置",
+  "lh.s1": "./assets/games/luckyhero/en_1.jpg",
+  "lh.s2": "./assets/games/luckyhero/en_2.jpg",
+  "lh.s3": "./assets/games/luckyhero/en_3.jpg"
 };

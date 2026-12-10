@@ -83,5 +83,13 @@
   "hs.desc": "把弹弓拉到最满，将骑着坐骑的勇者射向天空！边飞边斩杀怪物，用6种职业和60种坐骑冲向19个地区的首领。",
   "hs.genre": "休闲 · 动作",
   "tag.action": "动作",
-  "tag.collection": "收集"
+  "tag.collection": "收集",
+  "lh.title": "欧皇勇者",
+  "lh.tagline": "一记大奖暴击，全屏闪耀！",
+  "lh.desc": "选择职业，培养专属于你的勇者！勇者自动狩猎，最高可打出30倍大奖暴击。6次转职、装备抽卡与转生，离线时也能不断变强。",
+  "lh.genre": "放置RPG",
+  "tag.idle": "放置",
+  "lh.s1": "./assets/games/luckyhero/en_1.jpg",
+  "lh.s2": "./assets/games/luckyhero/en_2.jpg",
+  "lh.s3": "./assets/games/luckyhero/en_3.jpg"
 };

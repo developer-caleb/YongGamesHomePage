@@ -83,5 +83,13 @@
   "hs.desc": "Tarik ketapel sekuat-kuatnya dan luncurkan pahlawan berkendaraanmu ke langit! Tebas monster sambil terbang dan terjang bos di 19 wilayah dengan 6 kelas dan 60 tunggangan.",
   "hs.genre": "Kasual · Aksi",
   "tag.action": "Aksi",
-  "tag.collection": "Koleksi"
+  "tag.collection": "Koleksi",
+  "lh.title": "Lucky Slayer",
+  "lh.tagline": "Satu serangan jackpot menerangi layar!",
+  "lh.desc": "Pilih kelas dan besarkan pahlawanmu sendiri! Pahlawan berburu otomatis dan melancarkan serangan jackpot hingga x30. Dengan 6 kenaikan kelas, gacha perlengkapan, dan kelahiran kembali, kamu terus makin kuat meski sedang tidak bermain.",
+  "lh.genre": "RPG idle",
+  "tag.idle": "Idle",
+  "lh.s1": "./assets/games/luckyhero/en_1.jpg",
+  "lh.s2": "./assets/games/luckyhero/en_2.jpg",
+  "lh.s3": "./assets/games/luckyhero/en_3.jpg"
 };

@@ -83,5 +83,13 @@
   "hs.desc": "Span de katapult tot het uiterste en lanceer je held op zijn rijdier de lucht in! Hak monsters neer tijdens je vlucht en storm op de bazen van 19 gebieden af met 6 klassen en 60 rijdieren.",
   "hs.genre": "Casual · Actie",
   "tag.action": "Actie",
-  "tag.collection": "Verzamelen"
+  "tag.collection": "Verzamelen",
+  "lh.title": "Lucky Slayer",
+  "lh.tagline": "Eén jackpotklap laat het scherm oplichten!",
+  "lh.desc": "Kies een klasse en train je eigen held! Je held jaagt automatisch en deelt jackpotklappen uit tot x30. Met 6 klassepromoties, uitrusting-gacha en wedergeboortes word je sterker, zelfs als je niet speelt.",
+  "lh.genre": "Idle-RPG",
+  "tag.idle": "Idle",
+  "lh.s1": "./assets/games/luckyhero/en_1.jpg",
+  "lh.s2": "./assets/games/luckyhero/en_2.jpg",
+  "lh.s3": "./assets/games/luckyhero/en_3.jpg"
 };

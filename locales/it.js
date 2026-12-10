@@ -83,5 +83,13 @@
   "hs.desc": "Tendi la fionda al massimo e lancia in cielo il tuo eroe in sella! Abbatti i mostri in volo e carica i boss di 19 regioni con 6 classi e 60 cavalcature.",
   "hs.genre": "Casual · Azione",
   "tag.action": "Azione",
-  "tag.collection": "Collezione"
+  "tag.collection": "Collezione",
+  "lh.title": "Lucky Slayer",
+  "lh.tagline": "Un colpo jackpot illumina lo schermo!",
+  "lh.desc": "Scegli una classe e cresci il tuo eroe! Caccia in automatico e piazza colpi jackpot fino a x30. Con 6 avanzamenti di classe, gacha dell'equipaggiamento e rinascite, diventi più forte anche quando non giochi.",
+  "lh.genre": "GDR idle",
+  "tag.idle": "Idle",
+  "lh.s1": "./assets/games/luckyhero/en_1.jpg",
+  "lh.s2": "./assets/games/luckyhero/en_2.jpg",
+  "lh.s3": "./assets/games/luckyhero/en_3.jpg"
 };

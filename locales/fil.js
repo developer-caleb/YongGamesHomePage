@@ -83,5 +83,13 @@
   "hs.desc": "Hatakin nang todo ang tirador at ipadala sa langit ang bayani mong nakasakay! Tagain ang mga halimaw habang lumilipad at sugurin ang mga boss ng 19 na rehiyon gamit ang 6 na klase at 60 sasakyan.",
   "hs.genre": "Kaswal · Aksyon",
   "tag.action": "Aksyon",
-  "tag.collection": "Koleksyon"
+  "tag.collection": "Koleksyon",
+  "lh.title": "Lucky Slayer",
+  "lh.tagline": "Isang jackpot na tira, liliwanag ang screen!",
+  "lh.desc": "Pumili ng klase at palakihin ang sarili mong bayani! Kusang nangangaso ang bayani at nagpapakawala ng jackpot na tira hanggang x30. May 6 na job advancement, gear gacha at rebirth, kaya lumalakas ka kahit wala ka sa laro.",
+  "lh.genre": "Idle RPG",
+  "tag.idle": "Idle",
+  "lh.s1": "./assets/games/luckyhero/en_1.jpg",
+  "lh.s2": "./assets/games/luckyhero/en_2.jpg",
+  "lh.s3": "./assets/games/luckyhero/en_3.jpg"
 };

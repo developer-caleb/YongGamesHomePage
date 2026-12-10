@@ -83,5 +83,13 @@
   "hs.desc": "Sapanı sonuna kadar ger ve bineğindeki kahramanını gökyüzüne fırlat! Uçarken canavarları biç; 6 sınıf ve 60 binekle 19 bölgenin patronlarına hücum et.",
   "hs.genre": "Gündelik · Aksiyon",
   "tag.action": "Aksiyon",
-  "tag.collection": "Koleksiyon"
+  "tag.collection": "Koleksiyon",
+  "lh.title": "Lucky Slayer",
+  "lh.tagline": "Tek bir jackpot vuruşu ekranı aydınlatır!",
+  "lh.desc": "Bir sınıf seç ve kendi kahramanını büyüt! Kahraman otomatik avlanır ve x30'a kadar jackpot vuruşları yapar. 6 sınıf yükseltmesi, ekipman gacha'sı ve yeniden doğuşla oyunda değilken bile güçlenirsin.",
+  "lh.genre": "Idle RPG",
+  "tag.idle": "Idle",
+  "lh.s1": "./assets/games/luckyhero/en_1.jpg",
+  "lh.s2": "./assets/games/luckyhero/en_2.jpg",
+  "lh.s3": "./assets/games/luckyhero/en_3.jpg"
 };

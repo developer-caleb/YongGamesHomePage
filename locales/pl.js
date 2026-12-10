@@ -83,5 +83,13 @@
   "hs.desc": "Napnij procę do oporu i wystrzel bohatera na wierzchowcu w niebo! Tnij potwory w locie i szarżuj na bossów z 19 krain, korzystając z 6 klas i 60 wierzchowców.",
   "hs.genre": "Casual · Akcja",
   "tag.action": "Akcja",
-  "tag.collection": "Kolekcjonowanie"
+  "tag.collection": "Kolekcjonowanie",
+  "lh.title": "Lucky Slayer",
+  "lh.tagline": "Jeden cios jackpot rozświetla ekran!",
+  "lh.desc": "Wybierz klasę i wychowaj własnego bohatera! Poluje automatycznie i zadaje ciosy jackpot do x30. Dzięki 6 awansom klasy, gacha ekwipunku i odrodzeniom stajesz się silniejszy nawet wtedy, gdy nie grasz.",
+  "lh.genre": "Idle RPG",
+  "tag.idle": "Idle",
+  "lh.s1": "./assets/games/luckyhero/en_1.jpg",
+  "lh.s2": "./assets/games/luckyhero/en_2.jpg",
+  "lh.s3": "./assets/games/luckyhero/en_3.jpg"
 };

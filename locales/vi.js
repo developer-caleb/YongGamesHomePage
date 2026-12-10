@@ -83,5 +83,13 @@
   "hs.desc": "Kéo căng ná thun và bắn anh hùng cưỡi thú lên trời! Vừa bay vừa chém quái vật, rồi lao vào trùm của 19 vùng đất với 6 lớp nhân vật và 60 thú cưỡi.",
   "hs.genre": "Giải trí · Hành động",
   "tag.action": "Hành động",
-  "tag.collection": "Sưu tầm"
+  "tag.collection": "Sưu tầm",
+  "lh.title": "Lucky Slayer",
+  "lh.tagline": "Một đòn jackpot làm bừng sáng màn hình!",
+  "lh.desc": "Chọn lớp nhân vật và nuôi dũng sĩ của riêng bạn! Dũng sĩ tự động săn quái và tung đòn jackpot tới x30. 6 lần chuyển nghề, quay trang bị và tái sinh giúp bạn mạnh lên cả khi không chơi.",
+  "lh.genre": "RPG treo máy",
+  "tag.idle": "Treo máy",
+  "lh.s1": "./assets/games/luckyhero/en_1.jpg",
+  "lh.s2": "./assets/games/luckyhero/en_2.jpg",
+  "lh.s3": "./assets/games/luckyhero/en_3.jpg"
 };
