@@ -40,6 +40,7 @@
   "dwa.rating": "General (all ages)",
   "dwa.shotAlt": "Game screenshot",
   "dwa.cta": "Get it on Google Play",
+  "dwa.ctaIos": "Get it on the App Store",
   "coming.title": "Next Project",
   "coming.desc": "It's still a secret. Stay tuned for our next game!",
   "about.heading": "A small studio<br />serious about fun",

@@ -40,6 +40,7 @@
   "dwa.rating": "0+",
   "dwa.shotAlt": "Скриншот игры",
   "dwa.cta": "Скачать в Google Play",
+  "dwa.ctaIos": "Скачать в App Store",
   "coming.title": "Следующий проект",
   "coming.desc": "Пока это секрет. Следи за новостями — скоро новая игра!",
   "about.heading": "Маленькая студия,<br />которая всерьёз про веселье",

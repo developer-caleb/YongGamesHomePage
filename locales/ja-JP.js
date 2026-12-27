@@ -40,6 +40,7 @@
   "dwa.rating": "全年齢対象",
   "dwa.shotAlt": "ゲームのスクリーンショット",
   "dwa.cta": "Google Playで手に入れよう",
+  "dwa.ctaIos": "App Storeで手に入れよう",
   "coming.title": "次のプロジェクト",
   "coming.desc": "まだヒミツです。新作の発表をお楽しみに！",
   "about.heading": "「楽しい」に本気な<br />小さなスタジオ",

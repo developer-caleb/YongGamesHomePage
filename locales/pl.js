@@ -40,6 +40,7 @@
   "dwa.rating": "Dla wszystkich",
   "dwa.shotAlt": "Zrzut ekranu z gry",
   "dwa.cta": "Pobierz z Google Play",
+  "dwa.ctaIos": "Pobierz z App Store",
   "coming.title": "Kolejny projekt",
   "coming.desc": "Na razie to tajemnica. Czekajcie na naszą nową grę!",
   "about.heading": "Małe studio,<br />które na serio traktuje frajdę",

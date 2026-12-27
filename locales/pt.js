@@ -40,6 +40,7 @@
   "dwa.rating": "Para todas as idades",
   "dwa.shotAlt": "Captura de ecrã do jogo",
   "dwa.cta": "Disponível no Google Play",
+  "dwa.ctaIos": "Disponível na App Store",
   "coming.title": "Próximo projeto",
   "coming.desc": "Por agora é segredo. Fica atento ao nosso próximo jogo!",
   "about.heading": "Um pequeno estúdio<br />que leva a diversão a sério",

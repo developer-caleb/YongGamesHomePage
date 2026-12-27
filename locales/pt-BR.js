@@ -40,6 +40,7 @@
   "dwa.rating": "Livre",
   "dwa.shotAlt": "Captura de tela do jogo",
   "dwa.cta": "Baixe no Google Play",
+  "dwa.ctaIos": "Baixe na App Store",
   "coming.title": "Próximo projeto",
   "coming.desc": "Ainda é segredo. Fique de olho no nosso próximo jogo!",
   "about.heading": "Um estúdio pequenininho<br />que leva a diversão a sério",

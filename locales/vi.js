@@ -40,6 +40,7 @@
   "dwa.rating": "Mọi lứa tuổi",
   "dwa.shotAlt": "Ảnh chụp màn hình game",
   "dwa.cta": "Tải trên Google Play",
+  "dwa.ctaIos": "Tải trên App Store",
   "coming.title": "Dự án tiếp theo",
   "coming.desc": "Vẫn còn là bí mật nha. Hãy chờ đón game mới của tụi mình!",
   "about.heading": "Một studio nhỏ<br />nghiêm túc với niềm vui",

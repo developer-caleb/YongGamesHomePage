@@ -40,6 +40,7 @@
   "dwa.rating": "全年龄",
   "dwa.shotAlt": "游戏截图",
   "dwa.cta": "前往 Google Play 下载",
+  "dwa.ctaIos": "前往 App Store 下载",
   "coming.title": "下一个项目",
   "coming.desc": "现在还是秘密哦～敬请期待我们的新游戏！",
   "about.heading": "对好玩超认真的<br />小小工作室",

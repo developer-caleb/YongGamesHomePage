@@ -40,6 +40,7 @@
   "dwa.rating": "للجميع",
   "dwa.shotAlt": "لقطة شاشة من اللعبة",
   "dwa.cta": "احصل عليها من Google Play",
+  "dwa.ctaIos": "احصل عليها من App Store",
   "coming.title": "المشروع القادم",
   "coming.desc": "ما زال سرًّا! ترقّبوا لعبتنا الجديدة قريبًا.",
   "about.heading": "استوديو صغير<br />يأخذ المتعة بجدية",

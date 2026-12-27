@@ -40,6 +40,7 @@
   "dwa.rating": "Herkes için",
   "dwa.shotAlt": "Oyun ekran görüntüsü",
   "dwa.cta": "Google Play'den indir",
+  "dwa.ctaIos": "App Store'dan indir",
   "coming.title": "Sıradaki proje",
   "coming.desc": "Şimdilik sır! Yeni oyunumuzu bekleyin!",
   "about.heading": "Eğlenceyi ciddiye alan<br />küçük bir stüdyo",

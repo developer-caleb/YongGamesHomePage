@@ -40,6 +40,7 @@
   "dwa.rating": "普遍級",
   "dwa.shotAlt": "遊戲截圖",
   "dwa.cta": "在 Google Play 下載",
+  "dwa.ctaIos": "在 App Store 下載",
   "coming.title": "下一個企劃",
   "coming.desc": "現在還是祕密喔～敬請期待我們的新遊戲！",
   "about.heading": "對好玩超認真的<br />小小工作室",

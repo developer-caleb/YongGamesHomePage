@@ -40,6 +40,7 @@
   "dwa.rating": "전체이용가",
   "dwa.shotAlt": "게임 스크린샷",
   "dwa.cta": "Google Play에서 받기",
+  "dwa.ctaIos": "App Store에서 받기",
   "coming.title": "다음 프로젝트",
   "coming.desc": "아직은 비밀이에요. 곧 공개될 새 게임을 기대해주세요!",
   "about.heading": "재미에 진심인<br />작은 스튜디오",

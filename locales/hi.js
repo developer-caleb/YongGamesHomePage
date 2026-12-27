@@ -40,6 +40,7 @@
   "dwa.rating": "सभी के लिए",
   "dwa.shotAlt": "गेम का स्क्रीनशॉट",
   "dwa.cta": "Google Play पर पाएँ",
+  "dwa.ctaIos": "App Store पर पाएँ",
   "coming.title": "अगला प्रोजेक्ट",
   "coming.desc": "अभी ये एक राज़ है। हमारे अगले गेम का इंतज़ार करें!",
   "about.heading": "मज़े को लेकर गंभीर<br />एक छोटा-सा स्टूडियो",

@@ -40,6 +40,7 @@
   "dwa.rating": "Apto para todo público",
   "dwa.shotAlt": "Captura de pantalla del juego",
   "dwa.cta": "Descárgalo en Google Play",
+  "dwa.ctaIos": "Descárgalo en el App Store",
   "coming.title": "Próximo proyecto",
   "coming.desc": "Por ahora es un secreto. ¡Estén atentos a nuestro próximo juego!",
   "about.heading": "Un estudio chiquito<br />que se toma en serio la diversión",

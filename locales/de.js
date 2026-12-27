@@ -40,6 +40,7 @@
   "dwa.rating": "USK ab 0",
   "dwa.shotAlt": "Screenshot aus dem Spiel",
   "dwa.cta": "Jetzt bei Google Play",
+  "dwa.ctaIos": "Jetzt im App Store",
   "coming.title": "Nächstes Projekt",
   "coming.desc": "Noch ist es ein Geheimnis. Freu dich auf unser nächstes Spiel!",
   "about.heading": "Ein kleines Studio,<br />das Spaß ernst nimmt",

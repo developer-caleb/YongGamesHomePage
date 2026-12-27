@@ -40,6 +40,7 @@
   "dwa.rating": "PEGI 3",
   "dwa.shotAlt": "Screenshot del gioco",
   "dwa.cta": "Disponibile su Google Play",
+  "dwa.ctaIos": "Disponibile su App Store",
   "coming.title": "Prossimo progetto",
   "coming.desc": "Per ora è un segreto. Resta sintonizzato per il nostro prossimo gioco!",
   "about.heading": "Un piccolo studio<br />che prende sul serio il divertimento",

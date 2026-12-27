@@ -40,6 +40,7 @@
   "dwa.rating": "PEGI 3",
   "dwa.shotAlt": "Screenshot van de game",
   "dwa.cta": "Download op Google Play",
+  "dwa.ctaIos": "Download in de App Store",
   "coming.title": "Volgend project",
   "coming.desc": "Het is nog geheim. Houd ons in de gaten voor onze volgende game!",
   "about.heading": "Een kleine studio<br />die plezier serieus neemt",

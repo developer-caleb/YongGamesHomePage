@@ -40,6 +40,7 @@
   "dwa.rating": "PEGI 3",
   "dwa.shotAlt": "Skärmbild från spelet",
   "dwa.cta": "Hämta på Google Play",
+  "dwa.ctaIos": "Hämta i App Store",
   "coming.title": "Nästa projekt",
   "coming.desc": "Det är fortfarande hemligt. Håll utkik efter vårt nästa spel!",
   "about.heading": "En liten studio<br />som tar kul på allvar",

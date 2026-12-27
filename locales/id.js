@@ -40,6 +40,7 @@
   "dwa.rating": "Semua Umur",
   "dwa.shotAlt": "Tangkapan layar game",
   "dwa.cta": "Dapatkan di Google Play",
+  "dwa.ctaIos": "Dapatkan di App Store",
   "coming.title": "Proyek Berikutnya",
   "coming.desc": "Masih rahasia nih. Nantikan game baru kami, ya!",
   "about.heading": "Studio kecil<br />yang serius soal seru",

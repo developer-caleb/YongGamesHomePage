@@ -40,6 +40,7 @@
   "dwa.rating": "Para sa Lahat",
   "dwa.shotAlt": "Screenshot ng laro",
   "dwa.cta": "Kunin sa Google Play",
+  "dwa.ctaIos": "Kunin sa App Store",
   "coming.title": "Susunod na Project",
   "coming.desc": "Sikreto pa muna. Abangan ang bago naming laro!",
   "about.heading": "Maliit na studio<br />na seryoso sa saya",

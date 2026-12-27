@@ -40,6 +40,7 @@
   "dwa.rating": "適合所有年齡",
   "dwa.shotAlt": "遊戲截圖",
   "dwa.cta": "喺 Google Play 下載",
+  "dwa.ctaIos": "喺 App Store 下載",
   "coming.title": "下一個項目",
   "coming.desc": "暫時仲係秘密！密切留意我哋嘅新遊戲啦！",
   "about.heading": "對好玩好認真嘅<br />小型工作室",
