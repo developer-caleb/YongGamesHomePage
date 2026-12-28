@@ -599,6 +599,10 @@ h3 {
   aspect-ratio: 16 / 9;
 }
 
+.featured-cover.wide img.shot {
+  aspect-ratio: 1052 / 485;
+}
+
 .landscape .app-icon {
   position: absolute;
   right: 22px;

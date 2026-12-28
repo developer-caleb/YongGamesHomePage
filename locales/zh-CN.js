@@ -1,7 +1,7 @@
 // zh-CN 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["zh-CN"] = {
   "meta.title": "YongGames | 独立游戏工作室",
-  "meta.description": "YongGames 是一家独立游戏工作室，专做让人忍不住“再来一局”的好玩游戏。代表作：Typing Clash、养成角斗士公会、别看广告、Puzzle Duel、运气塔防：扑克守卫战、勇者弹弓：飞吧英雄、欧皇勇者。",
+  "meta.description": "YongGames 是一家独立游戏工作室，专做让人忍不住“再来一局”的好玩游戏。代表作：Typing Clash、养成角斗士公会、别看广告、Puzzle Duel、运气塔防：扑克守卫战、勇者弹弓：飞吧英雄、欧皇勇者、英雄之路。",
   "brand": "YongGames",
   "nav.home": "YongGames 首页",
   "nav.games": "游戏",
@@ -92,5 +92,10 @@
   "tag.idle": "放置",
   "lh.s1": "./assets/games/luckyhero/en_1.jpg",
   "lh.s2": "./assets/games/luckyhero/en_2.jpg",
-  "lh.s3": "./assets/games/luckyhero/en_3.jpg"
+  "lh.s3": "./assets/games/luckyhero/en_3.jpg",
+  "hr.title": "英雄之路",
+  "hr.tagline": "开启AUTO，狩猎开始！",
+  "hr.desc": "点一下AUTO，英雄就会自动狩猎！从骑士、精灵、法师、刺客中选择一个，强化装备、击败野外BOSS，收集变身与魔法玩偶。",
+  "hr.genre": "放置自动狩猎RPG",
+  "hr.img": "./assets/games/heroroad/zh-CN.jpg"
 };

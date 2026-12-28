@@ -1,7 +1,7 @@
 // nl 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["nl"] = {
   "meta.title": "YongGames | Indie-gamestudio",
-  "meta.description": "YongGames is een indie-gamestudio die leuke games maakt waarbij je steeds zegt: \"nog één potje.\" Uitgelichte titels: Typing Clash, Gladiatorengilde Manager, Kijk geen reclame, Puzzle Duel, Lucky Tower Poker Defense, Katapultheld: Vlieg, held, Lucky Slayer.",
+  "meta.description": "YongGames is een indie-gamestudio die leuke games maakt waarbij je steeds zegt: \"nog één potje.\" Uitgelichte titels: Typing Clash, Gladiatorengilde Manager, Kijk geen reclame, Puzzle Duel, Lucky Tower Poker Defense, Katapultheld: Vlieg, held, Lucky Slayer, Hero Road.",
   "brand": "YongGames",
   "nav.home": "YongGames home",
   "nav.games": "Games",
@@ -92,5 +92,10 @@
   "tag.idle": "Idle",
   "lh.s1": "./assets/games/luckyhero/en_1.jpg",
   "lh.s2": "./assets/games/luckyhero/en_2.jpg",
-  "lh.s3": "./assets/games/luckyhero/en_3.jpg"
+  "lh.s3": "./assets/games/luckyhero/en_3.jpg",
+  "hr.title": "Hero Road",
+  "hr.tagline": "Zet AUTO aan en de jacht begint!",
+  "hr.desc": "Tik op AUTO en je held jaagt helemaal vanzelf! Kies Ridder, Elf, Tovenaar of Sluipmoordenaar, betover je uitrusting, versla veldbazen en verzamel transformaties en magische poppen.",
+  "hr.genre": "Idle auto-jacht RPG",
+  "hr.img": "./assets/games/heroroad/nl-NL.jpg"
 };

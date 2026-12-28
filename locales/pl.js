@@ -1,7 +1,7 @@
 // pl 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["pl"] = {
   "meta.title": "YongGames | Niezależne studio gier",
-  "meta.description": "YongGames to niezależne studio tworzące wesołe gry, przy których mówisz „jeszcze tylko jedna runda!”. Nasze tytuły: Typing Clash, Gildia Gladiatorów: Manager, Nie oglądaj reklam, Puzzle Duel, Szczęśliwa Wieża: Poker Defense, Bohater z procy: Leć wysoko, Lucky Slayer.",
+  "meta.description": "YongGames to niezależne studio tworzące wesołe gry, przy których mówisz „jeszcze tylko jedna runda!”. Nasze tytuły: Typing Clash, Gildia Gladiatorów: Manager, Nie oglądaj reklam, Puzzle Duel, Szczęśliwa Wieża: Poker Defense, Bohater z procy: Leć wysoko, Lucky Slayer, Hero Road.",
   "brand": "YongGames",
   "nav.home": "Strona główna YongGames",
   "nav.games": "Gry",
@@ -92,5 +92,10 @@
   "tag.idle": "Idle",
   "lh.s1": "./assets/games/luckyhero/en_1.jpg",
   "lh.s2": "./assets/games/luckyhero/en_2.jpg",
-  "lh.s3": "./assets/games/luckyhero/en_3.jpg"
+  "lh.s3": "./assets/games/luckyhero/en_3.jpg",
+  "hr.title": "Hero Road",
+  "hr.tagline": "Włącz AUTO i ruszaj na łowy!",
+  "hr.desc": "Dotknij AUTO, a twój bohater zapoluje sam! Wybierz Rycerza, Elfa, Maga lub Zabójcę, ulepszaj ekwipunek, pokonuj bossów polowych i zbieraj przemiany oraz magiczne laleczki.",
+  "hr.genre": "Idle RPG z automatycznym polowaniem",
+  "hr.img": "./assets/games/heroroad/pl-PL.jpg"
 };

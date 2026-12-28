@@ -1,7 +1,7 @@
 // th 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["th"] = {
   "meta.title": "YongGames | สตูดิโอเกมอินดี้",
-  "meta.description": "YongGames คือสตูดิโอเกมอินดี้ที่สร้างเกมสนุกๆ ชวนให้พูดว่า \"อีกตาเดียวน่า!\" ผลงานเด่น: Typing Clash, ผู้จัดการกิลด์กลาดิเอเตอร์, อย่าดูโฆษณา, Puzzle Duel, ลัคกี้ทาวเวอร์ โป๊กเกอร์ดีเฟนซ์, ฮีโร่หนังสติ๊ก: บินไปเลยฮีโร่, Lucky Slayer",
+  "meta.description": "YongGames คือสตูดิโอเกมอินดี้ที่สร้างเกมสนุกๆ ชวนให้พูดว่า \"อีกตาเดียวน่า!\" ผลงานเด่น: Typing Clash, ผู้จัดการกิลด์กลาดิเอเตอร์, อย่าดูโฆษณา, Puzzle Duel, ลัคกี้ทาวเวอร์ โป๊กเกอร์ดีเฟนซ์, ฮีโร่หนังสติ๊ก: บินไปเลยฮีโร่, Lucky Slayer, ฮีโร่โร้ด",
   "brand": "YongGames",
   "nav.home": "หน้าแรก YongGames",
   "nav.games": "เกม",
@@ -92,5 +92,10 @@
   "tag.idle": "ออโต้",
   "lh.s1": "./assets/games/luckyhero/en_1.jpg",
   "lh.s2": "./assets/games/luckyhero/en_2.jpg",
-  "lh.s3": "./assets/games/luckyhero/en_3.jpg"
+  "lh.s3": "./assets/games/luckyhero/en_3.jpg",
+  "hr.title": "ฮีโร่โร้ด",
+  "hr.tagline": "เปิด AUTO แล้วออกล่าเลย!",
+  "hr.desc": "แค่กด AUTO ฮีโร่ก็ออกล่าให้เอง! เลือกอัศวิน เอลฟ์ จอมเวท หรือนักฆ่า เสริมพลังอุปกรณ์ ล้มบอสสนาม แล้วสะสมร่างแปลงและตุ๊กตามายา",
+  "hr.genre": "RPG ล่าออโต้แนวไอเดิล",
+  "hr.img": "./assets/games/heroroad/th.jpg"
 };

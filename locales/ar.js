@@ -1,7 +1,7 @@
 // ar 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["ar"] = {
   "meta.title": "YongGames | استوديو ألعاب مستقل",
-  "meta.description": "YongGames استوديو ألعاب مستقل يصنع ألعابًا ممتعة تجعلك تقول «جولة واحدة بعد!». أبرز ألعابنا: Typing Clash، مدير نقابة المجالدين، لا تشاهد الإعلانات، Puzzle Duel، دفاع برج البوكر المحظوظ، مقلاع البطل: طر يا بطل، Lucky Slayer.",
+  "meta.description": "YongGames استوديو ألعاب مستقل يصنع ألعابًا ممتعة تجعلك تقول «جولة واحدة بعد!». أبرز ألعابنا: Typing Clash، مدير نقابة المجالدين، لا تشاهد الإعلانات، Puzzle Duel، دفاع برج البوكر المحظوظ، مقلاع البطل: طر يا بطل، Lucky Slayer، طريق البطل.",
   "brand": "YongGames",
   "nav.home": "الصفحة الرئيسية لـ YongGames",
   "nav.games": "الألعاب",
@@ -92,5 +92,10 @@
   "tag.idle": "خاملة",
   "lh.s1": "./assets/games/luckyhero/en_1.jpg",
   "lh.s2": "./assets/games/luckyhero/en_2.jpg",
-  "lh.s3": "./assets/games/luckyhero/en_3.jpg"
+  "lh.s3": "./assets/games/luckyhero/en_3.jpg",
+  "hr.title": "طريق البطل",
+  "hr.tagline": "شغّل AUTO وابدأ الصيد!",
+  "hr.desc": "اضغط AUTO وسيصطاد بطلك من تلقاء نفسه! اختر الفارس أو الجنية أو الساحر أو القاتل المحترف، وعزّز عتادك، واهزم زعماء المناطق، واجمع التحوّلات والدمى السحرية.",
+  "hr.genre": "RPG خاملة بصيد تلقائي",
+  "hr.img": "./assets/games/heroroad/ar.jpg"
 };

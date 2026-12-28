@@ -1,7 +1,7 @@
 // hi 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["hi"] = {
   "meta.title": "YongGames | इंडी गेम स्टूडियो",
-  "meta.description": "YongGames एक इंडी गेम स्टूडियो है जो ऐसे मज़ेदार गेम बनाता है कि आप कहेंगे \"बस एक राउंड और!\" हमारे खास गेम: Typing Clash, ग्लेडिएटर गिल्ड मैनेजर, विज्ञापन मत देखो, Puzzle Duel, लकी टावर पोकर डिफ़ेंस, हीरो गुलेल: उड़ जा हीरो, Lucky Slayer।",
+  "meta.description": "YongGames एक इंडी गेम स्टूडियो है जो ऐसे मज़ेदार गेम बनाता है कि आप कहेंगे \"बस एक राउंड और!\" हमारे खास गेम: Typing Clash, ग्लेडिएटर गिल्ड मैनेजर, विज्ञापन मत देखो, Puzzle Duel, लकी टावर पोकर डिफ़ेंस, हीरो गुलेल: उड़ जा हीरो, Lucky Slayer, हीरो रोड।",
   "brand": "YongGames",
   "nav.home": "YongGames होम",
   "nav.games": "गेम्स",
@@ -92,5 +92,10 @@
   "tag.idle": "आइडल",
   "lh.s1": "./assets/games/luckyhero/en_1.jpg",
   "lh.s2": "./assets/games/luckyhero/en_2.jpg",
-  "lh.s3": "./assets/games/luckyhero/en_3.jpg"
+  "lh.s3": "./assets/games/luckyhero/en_3.jpg",
+  "hr.title": "हीरो रोड",
+  "hr.tagline": "AUTO चालू करें, शिकार शुरू!",
+  "hr.desc": "AUTO दबाइए और हीरो अपने आप शिकार करेगा! नाइट, परी, जादूगर या हत्यारा चुनें, गियर एन्हांस करें, फ़ील्ड बॉस हराएँ और ट्रांसफ़ॉर्मेशन व जादुई गुड़िया इकट्ठा करें।",
+  "hr.genre": "आइडल ऑटो हंट RPG",
+  "hr.img": "./assets/games/heroroad/hi-IN.jpg"
 };

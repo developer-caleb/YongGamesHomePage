@@ -1,7 +1,7 @@
 // sv 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["sv"] = {
   "meta.title": "YongGames | Indiespelstudio",
-  "meta.description": "YongGames är en indiespelstudio som gör roliga spel som får dig att säga \"bara en runda till\". Utvalda titlar: Typing Clash, Gladiatorgillet Manager, Titta inte på reklam, Puzzle Duel, Lyckotornet: Poker Defense, Slangbellehjälten: Flyg högt, Lucky Slayer.",
+  "meta.description": "YongGames är en indiespelstudio som gör roliga spel som får dig att säga \"bara en runda till\". Utvalda titlar: Typing Clash, Gladiatorgillet Manager, Titta inte på reklam, Puzzle Duel, Lyckotornet: Poker Defense, Slangbellehjälten: Flyg högt, Lucky Slayer, Hero Road.",
   "brand": "YongGames",
   "nav.home": "YongGames startsida",
   "nav.games": "Spel",
@@ -92,5 +92,10 @@
   "tag.idle": "Idle",
   "lh.s1": "./assets/games/luckyhero/en_1.jpg",
   "lh.s2": "./assets/games/luckyhero/en_2.jpg",
-  "lh.s3": "./assets/games/luckyhero/en_3.jpg"
+  "lh.s3": "./assets/games/luckyhero/en_3.jpg",
+  "hr.title": "Hero Road",
+  "hr.tagline": "Slå på AUTO och jakten börjar!",
+  "hr.desc": "Tryck på AUTO så jagar din hjälte på egen hand! Välj Riddare, Alv, Trollkarl eller Lönnmördare, uppgradera din utrustning, besegra fältbossar och samla förvandlingar och magiska dockor.",
+  "hr.genre": "Idle-RPG med autojakt",
+  "hr.img": "./assets/games/heroroad/sv-SE.jpg"
 };

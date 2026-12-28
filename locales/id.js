@@ -1,7 +1,7 @@
 // id 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["id"] = {
   "meta.title": "YongGames | Studio Game Indie",
-  "meta.description": "YongGames adalah studio game indie yang membuat game seru sampai kamu bilang \"satu ronde lagi deh!\" Game unggulan: Typing Clash, Gladiator Guild Manager, Jangan Tonton Iklan, Puzzle Duel, Lucky Tower Poker Defense, Ketapel Pahlawan: Terbanglah, Lucky Slayer.",
+  "meta.description": "YongGames adalah studio game indie yang membuat game seru sampai kamu bilang \"satu ronde lagi deh!\" Game unggulan: Typing Clash, Gladiator Guild Manager, Jangan Tonton Iklan, Puzzle Duel, Lucky Tower Poker Defense, Ketapel Pahlawan: Terbanglah, Lucky Slayer, Hero Road.",
   "brand": "YongGames",
   "nav.home": "Beranda YongGames",
   "nav.games": "Game",
@@ -92,5 +92,10 @@
   "tag.idle": "Idle",
   "lh.s1": "./assets/games/luckyhero/en_1.jpg",
   "lh.s2": "./assets/games/luckyhero/en_2.jpg",
-  "lh.s3": "./assets/games/luckyhero/en_3.jpg"
+  "lh.s3": "./assets/games/luckyhero/en_3.jpg",
+  "hr.title": "Hero Road",
+  "hr.tagline": "Nyalakan AUTO, perburuan dimulai!",
+  "hr.desc": "Tekan AUTO dan hero kamu berburu sendiri! Pilih Ksatria, Elf, Penyihir, atau Pembunuh Bayangan, perkuat gear, kalahkan bos lapangan, dan koleksi transformasi serta boneka sihir.",
+  "hr.genre": "RPG idle auto hunt",
+  "hr.img": "./assets/games/heroroad/id.jpg"
 };

@@ -1,7 +1,7 @@
 // ja-JP 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["ja-JP"] = {
   "meta.title": "YongGames | インディーゲームスタジオ",
-  "meta.description": "YongGamesは「あと1回だけ！」が止まらない、楽しいゲームを作るインディーゲームスタジオです。代表作：Typing Clash、剣闘士ギルド育成、広告を見ないで、Puzzle Duel、運ゲー塔ポーカーディフェンス、勇者スリング: 飛べヒーロー、豪運勇者。",
+  "meta.description": "YongGamesは「あと1回だけ！」が止まらない、楽しいゲームを作るインディーゲームスタジオです。代表作：Typing Clash、剣闘士ギルド育成、広告を見ないで、Puzzle Duel、運ゲー塔ポーカーディフェンス、勇者スリング: 飛べヒーロー、豪運勇者、ヒーローロード。",
   "brand": "YongGames",
   "nav.home": "YongGames ホーム",
   "nav.games": "ゲーム",
@@ -92,5 +92,10 @@
   "tag.idle": "放置",
   "lh.s1": "./assets/games/luckyhero/en_1.jpg",
   "lh.s2": "./assets/games/luckyhero/en_2.jpg",
-  "lh.s3": "./assets/games/luckyhero/en_3.jpg"
+  "lh.s3": "./assets/games/luckyhero/en_3.jpg",
+  "hr.title": "ヒーローロード",
+  "hr.tagline": "AUTOで狩りスタート！",
+  "hr.desc": "AUTOを押せば、ヒーローが自動で狩りをしてくれます！騎士・エルフ・魔法使い・アサシンから選び、装備を強化し、フィールドボスを倒して、変身と魔法人形を集めよう。",
+  "hr.genre": "放置系オート狩りRPG",
+  "hr.img": "./assets/games/heroroad/ja-JP.jpg"
 };

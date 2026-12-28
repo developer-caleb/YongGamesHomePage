@@ -1,7 +1,7 @@
 // ru 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["ru"] = {
   "meta.title": "YongGames | Инди-студия игр",
-  "meta.description": "YongGames — инди-студия, которая делает весёлые игры из серии «ну ещё один разок!». Наши хиты: Typing Clash, Гильдия гладиаторов: Менеджер, Не смотри рекламу, Puzzle Duel, Башня удачи: Покер Defense, Герой из рогатки: Лети, герой, Lucky Slayer.",
+  "meta.description": "YongGames — инди-студия, которая делает весёлые игры из серии «ну ещё один разок!». Наши хиты: Typing Clash, Гильдия гладиаторов: Менеджер, Не смотри рекламу, Puzzle Duel, Башня удачи: Покер Defense, Герой из рогатки: Лети, герой, Lucky Slayer, Дорога героя.",
   "brand": "YongGames",
   "nav.home": "Главная YongGames",
   "nav.games": "Игры",
@@ -92,5 +92,10 @@
   "tag.idle": "Idle",
   "lh.s1": "./assets/games/luckyhero/en_1.jpg",
   "lh.s2": "./assets/games/luckyhero/en_2.jpg",
-  "lh.s3": "./assets/games/luckyhero/en_3.jpg"
+  "lh.s3": "./assets/games/luckyhero/en_3.jpg",
+  "hr.title": "Дорога героя",
+  "hr.tagline": "Включи AUTO — и охота началась!",
+  "hr.desc": "Нажми AUTO, и герой сам отправится на охоту! Выбери рыцаря, эльфа, мага или ассасина, затачивай снаряжение, побеждай полевых боссов и собирай превращения и магических кукол.",
+  "hr.genre": "Idle RPG с автоохотой",
+  "hr.img": "./assets/games/heroroad/ru-RU.jpg"
 };

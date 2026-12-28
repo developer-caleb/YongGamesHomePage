@@ -1,7 +1,7 @@
 // pt 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["pt"] = {
   "meta.title": "YongGames | Estúdio de jogos indie",
-  "meta.description": "A YongGames é um estúdio indie que cria jogos divertidos daqueles que te fazem dizer \"só mais uma partida!\". Destaques: Typing Clash, Gestor da Guilda de Gladiadores, Não Vejas Anúncios, Puzzle Duel, Póquer da Sorte: Defesa de Torres, Herói Fisga: Voa, herói, Lucky Slayer.",
+  "meta.description": "A YongGames é um estúdio indie que cria jogos divertidos daqueles que te fazem dizer \"só mais uma partida!\". Destaques: Typing Clash, Gestor da Guilda de Gladiadores, Não Vejas Anúncios, Puzzle Duel, Póquer da Sorte: Defesa de Torres, Herói Fisga: Voa, herói, Lucky Slayer, Hero Road.",
   "brand": "YongGames",
   "nav.home": "Página inicial da YongGames",
   "nav.games": "Jogos",
@@ -92,5 +92,10 @@
   "tag.idle": "Idle",
   "lh.s1": "./assets/games/luckyhero/en_1.jpg",
   "lh.s2": "./assets/games/luckyhero/en_2.jpg",
-  "lh.s3": "./assets/games/luckyhero/en_3.jpg"
+  "lh.s3": "./assets/games/luckyhero/en_3.jpg",
+  "hr.title": "Hero Road",
+  "hr.tagline": "Liga o AUTO e começa a caçada!",
+  "hr.desc": "Toca em AUTO e o teu herói caça sozinho! Escolhe Cavaleiro, Elfo, Mago ou Assassino, melhora o equipamento, vence os chefes de campo e coleciona transformações e mascotes mágicas.",
+  "hr.genre": "RPG idle de caça automática",
+  "hr.img": "./assets/games/heroroad/pt-PT.jpg"
 };

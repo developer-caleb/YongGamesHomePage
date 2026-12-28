@@ -1,7 +1,7 @@
 // vi 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["vi"] = {
   "meta.title": "YongGames | Studio Game Indie",
-  "meta.description": "YongGames là studio game indie chuyên làm những tựa game vui đến mức bạn cứ muốn \"thêm một ván nữa thôi\". Game nổi bật: Typing Clash, Quản Lý Hội Đấu Sĩ, Đừng Xem Quảng Cáo, Puzzle Duel, Thủ Thành Poker May Mắn, Ná Thun Anh Hùng: Bay Lên Nào, Lucky Slayer.",
+  "meta.description": "YongGames là studio game indie chuyên làm những tựa game vui đến mức bạn cứ muốn \"thêm một ván nữa thôi\". Game nổi bật: Typing Clash, Quản Lý Hội Đấu Sĩ, Đừng Xem Quảng Cáo, Puzzle Duel, Thủ Thành Poker May Mắn, Ná Thun Anh Hùng: Bay Lên Nào, Lucky Slayer, Hero Road.",
   "brand": "YongGames",
   "nav.home": "Trang chủ YongGames",
   "nav.games": "Trò chơi",
@@ -92,5 +92,10 @@
   "tag.idle": "Treo máy",
   "lh.s1": "./assets/games/luckyhero/en_1.jpg",
   "lh.s2": "./assets/games/luckyhero/en_2.jpg",
-  "lh.s3": "./assets/games/luckyhero/en_3.jpg"
+  "lh.s3": "./assets/games/luckyhero/en_3.jpg",
+  "hr.title": "Hero Road",
+  "hr.tagline": "Bật AUTO là săn!",
+  "hr.desc": "Chỉ cần bật AUTO, anh hùng sẽ tự đi săn! Chọn Hiệp sĩ, Elf, Pháp sư hoặc Sát thủ, cường hóa trang bị, hạ boss vùng và sưu tầm biến hình cùng búp bê ma thuật.",
+  "hr.genre": "RPG treo máy tự săn",
+  "hr.img": "./assets/games/heroroad/vi.jpg"
 };

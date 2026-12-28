@@ -1,7 +1,7 @@
 // it 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["it"] = {
   "meta.title": "YongGames | Studio di giochi indie",
-  "meta.description": "YongGames è uno studio di giochi indie che crea giochi divertenti che ti fanno dire \"dai, ancora una partita\". Titoli in evidenza: Typing Clash, Gilda dei Gladiatori Manager, Non guardare le pubblicità, Puzzle Duel, Torre Fortunata: Poker Defense, Eroe Fionda: Vola, eroe, Lucky Slayer.",
+  "meta.description": "YongGames è uno studio di giochi indie che crea giochi divertenti che ti fanno dire \"dai, ancora una partita\". Titoli in evidenza: Typing Clash, Gilda dei Gladiatori Manager, Non guardare le pubblicità, Puzzle Duel, Torre Fortunata: Poker Defense, Eroe Fionda: Vola, eroe, Lucky Slayer, Hero Road.",
   "brand": "YongGames",
   "nav.home": "Home di YongGames",
   "nav.games": "Giochi",
@@ -92,5 +92,10 @@
   "tag.idle": "Idle",
   "lh.s1": "./assets/games/luckyhero/en_1.jpg",
   "lh.s2": "./assets/games/luckyhero/en_2.jpg",
-  "lh.s3": "./assets/games/luckyhero/en_3.jpg"
+  "lh.s3": "./assets/games/luckyhero/en_3.jpg",
+  "hr.title": "Hero Road",
+  "hr.tagline": "Attiva AUTO e la caccia comincia!",
+  "hr.desc": "Tocca AUTO e il tuo eroe caccia da solo! Scegli tra Cavaliere, Elfo, Mago e Assassino, incanta l'equipaggiamento, batti i boss di campo e colleziona trasformazioni e bambole magiche.",
+  "hr.genre": "RPG idle con caccia automatica",
+  "hr.img": "./assets/games/heroroad/it-IT.jpg"
 };

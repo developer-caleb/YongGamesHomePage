@@ -1,7 +1,7 @@
 // ko 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["ko"] = {
   "meta.title": "용게임즈 YongGames | 인디 게임 스튜디오",
-  "meta.description": "용게임즈(YongGames)는 한 판만 더 하고 싶어지는 즐거운 게임을 만드는 인디 게임 스튜디오입니다. 대표작: Typing Clash, 검투사 길드 키우기, 광고를 보지 마세요, Puzzle Duel, 운빨 탑 포커 디펜스, 용사 새총 발사 키우기: 날아라 히어로, 운빨 용사 키우기.",
+  "meta.description": "용게임즈(YongGames)는 한 판만 더 하고 싶어지는 즐거운 게임을 만드는 인디 게임 스튜디오입니다. 대표작: Typing Clash, 검투사 길드 키우기, 광고를 보지 마세요, Puzzle Duel, 운빨 탑 포커 디펜스, 용사 새총 발사 키우기: 날아라 히어로, 운빨 용사 키우기, 히어로 로드.",
   "brand": "용게임즈",
   "nav.home": "용게임즈 홈",
   "nav.games": "게임",
@@ -92,5 +92,10 @@
   "tag.idle": "방치형",
   "lh.s1": "./assets/games/luckyhero/ko_1.jpg",
   "lh.s2": "./assets/games/luckyhero/ko_2.jpg",
-  "lh.s3": "./assets/games/luckyhero/ko_3.jpg"
+  "lh.s3": "./assets/games/luckyhero/ko_3.jpg",
+  "hr.title": "히어로 로드",
+  "hr.tagline": "AUTO 켜고 사냥 시작!",
+  "hr.desc": "AUTO만 켜면 영웅이 알아서 사냥해요! 기사, 요정, 마법사, 암살자 중 하나를 골라 장비를 강화하고, 필드 보스를 잡고, 변신과 마법 인형을 모아보세요.",
+  "hr.genre": "방치형 자동사냥 RPG",
+  "hr.img": "./assets/games/heroroad/ko-KR.jpg"
 };

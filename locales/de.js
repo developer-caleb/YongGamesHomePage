@@ -1,7 +1,7 @@
 // de 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["de"] = {
   "meta.title": "YongGames | Indie-Gamestudio",
-  "meta.description": "YongGames ist ein Indie-Gamestudio, das spaßige Spiele macht, bei denen du immer wieder sagst: „Nur noch eine Runde!“ Unsere Highlights: Typing Clash, Gladiatorengilde Manager, Schau keine Werbung, Puzzle Duel, Glücksturm Poker Defense, Helden-Schleuder: Flieg, Held, Lucky Slayer.",
+  "meta.description": "YongGames ist ein Indie-Gamestudio, das spaßige Spiele macht, bei denen du immer wieder sagst: „Nur noch eine Runde!“ Unsere Highlights: Typing Clash, Gladiatorengilde Manager, Schau keine Werbung, Puzzle Duel, Glücksturm Poker Defense, Helden-Schleuder: Flieg, Held, Lucky Slayer, Hero Road.",
   "brand": "YongGames",
   "nav.home": "YongGames Startseite",
   "nav.games": "Spiele",
@@ -92,5 +92,10 @@
   "tag.idle": "Idle",
   "lh.s1": "./assets/games/luckyhero/en_1.jpg",
   "lh.s2": "./assets/games/luckyhero/en_2.jpg",
-  "lh.s3": "./assets/games/luckyhero/en_3.jpg"
+  "lh.s3": "./assets/games/luckyhero/en_3.jpg",
+  "hr.title": "Hero Road",
+  "hr.tagline": "AUTO an und die Jagd beginnt!",
+  "hr.desc": "Tippe auf AUTO und dein Held jagt ganz von allein! Wähle Ritter, Elfe, Magier oder Assassine, verzaubere deine Ausrüstung, besiege Feldbosse und sammle Verwandlungen und Magische Puppen.",
+  "hr.genre": "Idle-RPG mit Auto-Jagd",
+  "hr.img": "./assets/games/heroroad/de-DE.jpg"
 };

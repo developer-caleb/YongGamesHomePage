@@ -1,7 +1,7 @@
 // fr 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["fr"] = {
   "meta.title": "YongGames | Studio de jeux indé",
-  "meta.description": "YongGames est un studio de jeux indé qui crée des jeux fun qui donnent envie de dire « allez, encore une partie ». Nos titres phares : Typing Clash, Gladiator Guild Manager, Ne regarde pas les pubs, Puzzle Duel, Lucky Tower : Poker Defense, Héros Lance-Pierre : Vole haut, Lucky Slayer.",
+  "meta.description": "YongGames est un studio de jeux indé qui crée des jeux fun qui donnent envie de dire « allez, encore une partie ». Nos titres phares : Typing Clash, Gladiator Guild Manager, Ne regarde pas les pubs, Puzzle Duel, Lucky Tower : Poker Defense, Héros Lance-Pierre : Vole haut, Lucky Slayer, Hero Road.",
   "brand": "YongGames",
   "nav.home": "Accueil YongGames",
   "nav.games": "Jeux",
@@ -92,5 +92,10 @@
   "tag.idle": "Idle",
   "lh.s1": "./assets/games/luckyhero/en_1.jpg",
   "lh.s2": "./assets/games/luckyhero/en_2.jpg",
-  "lh.s3": "./assets/games/luckyhero/en_3.jpg"
+  "lh.s3": "./assets/games/luckyhero/en_3.jpg",
+  "hr.title": "Hero Road",
+  "hr.tagline": "Active AUTO et la chasse commence !",
+  "hr.desc": "Appuie sur AUTO et ton héros chasse tout seul ! Choisis Chevalier, Elfe, Mage ou Assassin, enchante ton équipement, bats les boss de zone et collectionne transformations et poupées magiques.",
+  "hr.genre": "RPG idle de chasse auto",
+  "hr.img": "./assets/games/heroroad/fr-FR.jpg"
 };

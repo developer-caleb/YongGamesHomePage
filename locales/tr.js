@@ -1,7 +1,7 @@
 // tr 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["tr"] = {
   "meta.title": "YongGames | Bağımsız Oyun Stüdyosu",
-  "meta.description": "YongGames, \"bir el daha!\" dedirten eğlenceli oyunlar yapan bağımsız bir oyun stüdyosu. Öne çıkan oyunlar: Typing Clash, Gladyatör Loncası Yöneticisi, Reklam İzleme, Puzzle Duel, Şanslı Kule Poker Savunması, Sapanlı Kahraman: Uç, kahraman, Lucky Slayer.",
+  "meta.description": "YongGames, \"bir el daha!\" dedirten eğlenceli oyunlar yapan bağımsız bir oyun stüdyosu. Öne çıkan oyunlar: Typing Clash, Gladyatör Loncası Yöneticisi, Reklam İzleme, Puzzle Duel, Şanslı Kule Poker Savunması, Sapanlı Kahraman: Uç, kahraman, Lucky Slayer, Hero Road.",
   "brand": "YongGames",
   "nav.home": "YongGames ana sayfa",
   "nav.games": "Oyunlar",
@@ -92,5 +92,10 @@
   "tag.idle": "Idle",
   "lh.s1": "./assets/games/luckyhero/en_1.jpg",
   "lh.s2": "./assets/games/luckyhero/en_2.jpg",
-  "lh.s3": "./assets/games/luckyhero/en_3.jpg"
+  "lh.s3": "./assets/games/luckyhero/en_3.jpg",
+  "hr.title": "Hero Road",
+  "hr.tagline": "AUTO'yu aç, av başlasın!",
+  "hr.desc": "AUTO'ya dokun, kahramanın kendi kendine avlansın! Şövalye, Peri, Büyücü veya Suikastçı seç, ekipmanını güçlendir, saha patronlarını yen, dönüşümleri ve sihirli bebekleri topla.",
+  "hr.genre": "Otomatik avlı idle RPG",
+  "hr.img": "./assets/games/heroroad/tr-TR.jpg"
 };

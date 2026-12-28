@@ -1,7 +1,7 @@
 // en 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["en"] = {
   "meta.title": "YongGames | Indie Game Studio",
-  "meta.description": "YongGames is an indie game studio making fun games that keep you saying \"just one more round.\" Featured titles: Typing Clash, Gladiator Guild Manager, Don't Watch Ads, Puzzle Duel, Lucky Tower Poker Defense, Hero Sling: Fly, Hero, Lucky Slayer.",
+  "meta.description": "YongGames is an indie game studio making fun games that keep you saying \"just one more round.\" Featured titles: Typing Clash, Gladiator Guild Manager, Don't Watch Ads, Puzzle Duel, Lucky Tower Poker Defense, Hero Sling: Fly, Hero, Lucky Slayer, Hero Road.",
   "brand": "YongGames",
   "nav.home": "YongGames home",
   "nav.games": "Games",
@@ -92,5 +92,10 @@
   "tag.idle": "Idle",
   "lh.s1": "./assets/games/luckyhero/en_1.jpg",
   "lh.s2": "./assets/games/luckyhero/en_2.jpg",
-  "lh.s3": "./assets/games/luckyhero/en_3.jpg"
+  "lh.s3": "./assets/games/luckyhero/en_3.jpg",
+  "hr.title": "Hero Road",
+  "hr.tagline": "Turn on AUTO and the hunt begins!",
+  "hr.desc": "Tap AUTO and your hero hunts on their own! Pick a Knight, Elf, Wizard or Assassin, enchant your gear, beat field bosses and collect transformations and magic pets.",
+  "hr.genre": "Idle Auto-Hunt RPG",
+  "hr.img": "./assets/games/heroroad/en-US.jpg"
 };

@@ -1,7 +1,7 @@
 // fil 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["fil"] = {
   "meta.title": "YongGames | Indie Game Studio",
-  "meta.description": "Ang YongGames ay isang indie game studio na gumagawa ng masasayang laro na mapapasabi ka ng \"isa pang round!\" Mga tampok na laro: Typing Clash, Gladiator Guild Manager, Huwag Manood ng Ads, Puzzle Duel, Lucky Tower Poker Defense, Bayaning Tirador: Lumipad ka, Lucky Slayer.",
+  "meta.description": "Ang YongGames ay isang indie game studio na gumagawa ng masasayang laro na mapapasabi ka ng \"isa pang round!\" Mga tampok na laro: Typing Clash, Gladiator Guild Manager, Huwag Manood ng Ads, Puzzle Duel, Lucky Tower Poker Defense, Bayaning Tirador: Lumipad ka, Lucky Slayer, Hero Road.",
   "brand": "YongGames",
   "nav.home": "Home ng YongGames",
   "nav.games": "Mga Laro",
@@ -92,5 +92,10 @@
   "tag.idle": "Idle",
   "lh.s1": "./assets/games/luckyhero/en_1.jpg",
   "lh.s2": "./assets/games/luckyhero/en_2.jpg",
-  "lh.s3": "./assets/games/luckyhero/en_3.jpg"
+  "lh.s3": "./assets/games/luckyhero/en_3.jpg",
+  "hr.title": "Hero Road",
+  "hr.tagline": "Buksan ang AUTO at simulan ang pangangaso!",
+  "hr.desc": "Pindutin ang AUTO at kusang mangangaso ang bayani mo! Pumili ng Kabalyero, Elf, Salamangkero o Assassin, i-enchant ang gear, talunin ang mga field boss, at mangolekta ng mga transformation at mahiwagang manika.",
+  "hr.genre": "Idle auto-hunt RPG",
+  "hr.img": "./assets/games/heroroad/fil.jpg"
 };
