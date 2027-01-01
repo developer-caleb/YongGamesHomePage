@@ -1,7 +1,7 @@
 // vi 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["vi"] = {
   "meta.title": "YongGames | Studio Game Indie",
-  "meta.description": "YongGames là studio game indie chuyên làm những tựa game vui đến mức bạn cứ muốn \"thêm một ván nữa thôi\". Game nổi bật: Typing Clash, Quản Lý Hội Đấu Sĩ, Đừng Xem Quảng Cáo, Puzzle Duel, Thủ Thành Poker May Mắn, Ná Thun Anh Hùng: Bay Lên Nào, Lucky Slayer, Hero Road.",
+  "meta.description": "YongGames là studio game indie chuyên làm những tựa game vui đến mức bạn cứ muốn \"thêm một ván nữa thôi\". Game nổi bật: Typing Clash, Quản Lý Hội Đấu Sĩ, Đừng Xem Quảng Cáo, Puzzle Duel, Thủ Thành Poker May Mắn, Ná Thun Anh Hùng: Bay Lên Nào, Lucky Slayer, Hero Road, Vua Home Run Tương Lai.",
   "brand": "YongGames",
   "nav.home": "Trang chủ YongGames",
   "nav.games": "Trò chơi",
@@ -97,5 +97,13 @@
   "hr.tagline": "Bật AUTO là săn!",
   "hr.desc": "Chỉ cần bật AUTO, anh hùng sẽ tự đi săn! Chọn Hiệp sĩ, Elf, Pháp sư hoặc Sát thủ, cường hóa trang bị, hạ boss vùng và sưu tầm biến hình cùng búp bê ma thuật.",
   "hr.genre": "RPG treo máy tự săn",
-  "hr.img": "./assets/games/heroroad/vi.jpg"
+  "hr.img": "./assets/games/heroroad/vi.jpg",
+  "tag.sports": "Thể thao",
+  "hk.title": "Vua Home Run Tương Lai",
+  "hk.tagline": "Một cú đánh, bay tận vũ trụ!",
+  "hk.desc": "Chỉ cần canh đúng thời điểm! Game home run 3D ai cũng chơi được. Chạm vào màn hình đúng lúc bóng bay tới gôn nhà. Canh thật chuẩn, dòng chữ \"PERFECT!\" sẽ bùng nổ và cả khán đài reo hò.",
+  "hk.genre": "Game đánh home run bóng chày",
+  "hk.s1": "./assets/games/homerunking/en_1.jpg",
+  "hk.s2": "./assets/games/homerunking/en_2.jpg",
+  "hk.s3": "./assets/games/homerunking/en_3.jpg"
 };

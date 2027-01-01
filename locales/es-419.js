@@ -1,7 +1,7 @@
 // es-419 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["es-419"] = {
   "meta.title": "YongGames | Estudio de videojuegos indie",
-  "meta.description": "YongGames es un estudio indie que crea juegos divertidos de esos que te hacen decir \"¡una partida más!\". Destacados: Typing Clash, Mánager del Gremio de Gladiadores, No mires anuncios, Puzzle Duel, Póker con Suerte: Defensa de Torres, Héroe Resortera: Vuela, héroe, Lucky Slayer, Hero Road.",
+  "meta.description": "YongGames es un estudio indie que crea juegos divertidos de esos que te hacen decir \"¡una partida más!\". Destacados: Typing Clash, Mánager del Gremio de Gladiadores, No mires anuncios, Puzzle Duel, Póker con Suerte: Defensa de Torres, Héroe Resortera: Vuela, héroe, Lucky Slayer, Hero Road, El Próximo Rey del Jonrón.",
   "brand": "YongGames",
   "nav.home": "Inicio de YongGames",
   "nav.games": "Juegos",
@@ -97,5 +97,13 @@
   "hr.tagline": "¡Activa AUTO y empieza la caza!",
   "hr.desc": "¡Toca AUTO y tu héroe cazará por su cuenta! Elige Caballero, Elfo, Mago o Asesino, mejora tu equipo, vence a los jefes de campo y colecciona transformaciones y mascotas mágicas.",
   "hr.genre": "RPG idle de caza automática",
-  "hr.img": "./assets/games/heroroad/es-419.jpg"
+  "hr.img": "./assets/games/heroroad/es-419.jpg",
+  "tag.sports": "Deportes",
+  "hk.title": "El Próximo Rey del Jonrón",
+  "hk.tagline": "¡Un batazo al fin del universo!",
+  "hk.desc": "¡Solo necesitas buen timing! Un juego de jonrones en 3D que cualquiera puede disfrutar. Toca justo cuando la pelota cruce el plato. Si le pegas en el momento exacto, aparece «PERFECT!» y la tribuna enloquece.",
+  "hk.genre": "Juego de jonrones de béisbol",
+  "hk.s1": "./assets/games/homerunking/en_1.jpg",
+  "hk.s2": "./assets/games/homerunking/en_2.jpg",
+  "hk.s3": "./assets/games/homerunking/en_3.jpg"
 };

@@ -1,7 +1,7 @@
 // sv 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["sv"] = {
   "meta.title": "YongGames | Indiespelstudio",
-  "meta.description": "YongGames är en indiespelstudio som gör roliga spel som får dig att säga \"bara en runda till\". Utvalda titlar: Typing Clash, Gladiatorgillet Manager, Titta inte på reklam, Puzzle Duel, Lyckotornet: Poker Defense, Slangbellehjälten: Flyg högt, Lucky Slayer, Hero Road.",
+  "meta.description": "YongGames är en indiespelstudio som gör roliga spel som får dig att säga \"bara en runda till\". Utvalda titlar: Typing Clash, Gladiatorgillet Manager, Titta inte på reklam, Puzzle Duel, Lyckotornet: Poker Defense, Slangbellehjälten: Flyg högt, Lucky Slayer, Hero Road, Nästa Homerun-kung.",
   "brand": "YongGames",
   "nav.home": "YongGames startsida",
   "nav.games": "Spel",
@@ -97,5 +97,13 @@
   "hr.tagline": "Slå på AUTO och jakten börjar!",
   "hr.desc": "Tryck på AUTO så jagar din hjälte på egen hand! Välj Riddare, Alv, Trollkarl eller Lönnmördare, uppgradera din utrustning, besegra fältbossar och samla förvandlingar och magiska dockor.",
   "hr.genre": "Idle-RPG med autojakt",
-  "hr.img": "./assets/games/heroroad/sv-SE.jpg"
+  "hr.img": "./assets/games/heroroad/sv-SE.jpg",
+  "tag.sports": "Sport",
+  "hk.title": "Nästa Homerun-kung",
+  "hk.tagline": "Ett slag till universums ände!",
+  "hk.desc": "Pricka tajmingen, mer behövs inte! Ett 3D-homerunspel som vem som helst kan plocka upp. Tryck precis i rätt ögonblick när bollen kommer flygande. Träffar du perfekt blixtrar ”PERFECT!” till och publiken blir helt vild.",
+  "hk.genre": "Homerunspel i baseboll",
+  "hk.s1": "./assets/games/homerunking/en_1.jpg",
+  "hk.s2": "./assets/games/homerunking/en_2.jpg",
+  "hk.s3": "./assets/games/homerunking/en_3.jpg"
 };

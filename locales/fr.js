@@ -1,7 +1,7 @@
 // fr 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["fr"] = {
   "meta.title": "YongGames | Studio de jeux indé",
-  "meta.description": "YongGames est un studio de jeux indé qui crée des jeux fun qui donnent envie de dire « allez, encore une partie ». Nos titres phares : Typing Clash, Gladiator Guild Manager, Ne regarde pas les pubs, Puzzle Duel, Lucky Tower : Poker Defense, Héros Lance-Pierre : Vole haut, Lucky Slayer, Hero Road.",
+  "meta.description": "YongGames est un studio de jeux indé qui crée des jeux fun qui donnent envie de dire « allez, encore une partie ». Nos titres phares : Typing Clash, Gladiator Guild Manager, Ne regarde pas les pubs, Puzzle Duel, Lucky Tower : Poker Defense, Héros Lance-Pierre : Vole haut, Lucky Slayer, Hero Road, Le Futur Roi du Home Run.",
   "brand": "YongGames",
   "nav.home": "Accueil YongGames",
   "nav.games": "Jeux",
@@ -97,5 +97,13 @@
   "hr.tagline": "Active AUTO et la chasse commence !",
   "hr.desc": "Appuie sur AUTO et ton héros chasse tout seul ! Choisis Chevalier, Elfe, Mage ou Assassin, enchante ton équipement, bats les boss de zone et collectionne transformations et poupées magiques.",
   "hr.genre": "RPG idle de chasse auto",
-  "hr.img": "./assets/games/heroroad/fr-FR.jpg"
+  "hr.img": "./assets/games/heroroad/fr-FR.jpg",
+  "tag.sports": "Sport",
+  "hk.title": "Le Futur Roi du Home Run",
+  "hk.tagline": "Une frappe jusqu’au bout de l’univers !",
+  "hk.desc": "Tout est dans le timing ! Un jeu de home run en 3D que tout le monde peut prendre en main. Touche l’écran pile au moment où la balle passe au-dessus du marbre. Frappe parfaite ? « PERFECT! » s’affiche et le public explose de joie.",
+  "hk.genre": "Jeu de home run (baseball)",
+  "hk.s1": "./assets/games/homerunking/en_1.jpg",
+  "hk.s2": "./assets/games/homerunking/en_2.jpg",
+  "hk.s3": "./assets/games/homerunking/en_3.jpg"
 };

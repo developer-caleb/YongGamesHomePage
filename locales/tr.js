@@ -1,7 +1,7 @@
 // tr 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["tr"] = {
   "meta.title": "YongGames | Bağımsız Oyun Stüdyosu",
-  "meta.description": "YongGames, \"bir el daha!\" dedirten eğlenceli oyunlar yapan bağımsız bir oyun stüdyosu. Öne çıkan oyunlar: Typing Clash, Gladyatör Loncası Yöneticisi, Reklam İzleme, Puzzle Duel, Şanslı Kule Poker Savunması, Sapanlı Kahraman: Uç, kahraman, Lucky Slayer, Hero Road.",
+  "meta.description": "YongGames, \"bir el daha!\" dedirten eğlenceli oyunlar yapan bağımsız bir oyun stüdyosu. Öne çıkan oyunlar: Typing Clash, Gladyatör Loncası Yöneticisi, Reklam İzleme, Puzzle Duel, Şanslı Kule Poker Savunması, Sapanlı Kahraman: Uç, kahraman, Lucky Slayer, Hero Road, Geleceğin Home Run Kralı.",
   "brand": "YongGames",
   "nav.home": "YongGames ana sayfa",
   "nav.games": "Oyunlar",
@@ -97,5 +97,13 @@
   "hr.tagline": "AUTO'yu aç, av başlasın!",
   "hr.desc": "AUTO'ya dokun, kahramanın kendi kendine avlansın! Şövalye, Peri, Büyücü veya Suikastçı seç, ekipmanını güçlendir, saha patronlarını yen, dönüşümleri ve sihirli bebekleri topla.",
   "hr.genre": "Otomatik avlı idle RPG",
-  "hr.img": "./assets/games/heroroad/tr-TR.jpg"
+  "hr.img": "./assets/games/heroroad/tr-TR.jpg",
+  "tag.sports": "Spor",
+  "hk.title": "Geleceğin Home Run Kralı",
+  "hk.tagline": "Tek vuruşla evrenin ucuna!",
+  "hk.desc": "Zamanlamayı tuttur, yeter! Herkesin kolayca oynayabileceği 3D home run oyunu. Top tam önüne geldiği anda ekrana dokun. Tam isabet ettirirsen \"PERFECT!\" yazısı parlar, tribünler coşar.",
+  "hk.genre": "Beyzbol home run oyunu",
+  "hk.s1": "./assets/games/homerunking/en_1.jpg",
+  "hk.s2": "./assets/games/homerunking/en_2.jpg",
+  "hk.s3": "./assets/games/homerunking/en_3.jpg"
 };

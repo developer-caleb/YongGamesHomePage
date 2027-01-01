@@ -1,7 +1,7 @@
 // ko 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["ko"] = {
   "meta.title": "용게임즈 YongGames | 인디 게임 스튜디오",
-  "meta.description": "용게임즈(YongGames)는 한 판만 더 하고 싶어지는 즐거운 게임을 만드는 인디 게임 스튜디오입니다. 대표작: Typing Clash, 검투사 길드 키우기, 광고를 보지 마세요, Puzzle Duel, 운빨 탑 포커 디펜스, 용사 새총 발사 키우기: 날아라 히어로, 운빨 용사 키우기, 히어로 로드.",
+  "meta.description": "용게임즈(YongGames)는 한 판만 더 하고 싶어지는 즐거운 게임을 만드는 인디 게임 스튜디오입니다. 대표작: Typing Clash, 검투사 길드 키우기, 광고를 보지 마세요, Puzzle Duel, 운빨 탑 포커 디펜스, 용사 새총 발사 키우기: 날아라 히어로, 운빨 용사 키우기, 히어로 로드, 내일은 홈런왕.",
   "brand": "용게임즈",
   "nav.home": "용게임즈 홈",
   "nav.games": "게임",
@@ -97,5 +97,13 @@
   "hr.tagline": "AUTO 켜고 사냥 시작!",
   "hr.desc": "AUTO만 켜면 영웅이 알아서 사냥해요! 기사, 요정, 마법사, 암살자 중 하나를 골라 장비를 강화하고, 필드 보스를 잡고, 변신과 마법 인형을 모아보세요.",
   "hr.genre": "방치형 자동사냥 RPG",
-  "hr.img": "./assets/games/heroroad/ko-KR.jpg"
+  "hr.img": "./assets/games/heroroad/ko-KR.jpg",
+  "tag.sports": "스포츠",
+  "hk.title": "내일은 홈런왕",
+  "hk.tagline": "한 번 치면 우주 끝까지!",
+  "hk.desc": "타이밍만 맞추면 끝! 누구나 쉽게 즐기는 3D 홈런 게임이에요. 날아오는 공을 딱 맞는 순간에 탭하세요. 완벽한 타이밍이면 \"PERFECT!\"가 터지고, 관중석이 들썩입니다.",
+  "hk.genre": "야구 홈런 게임",
+  "hk.s1": "./assets/games/homerunking/ko_1.jpg",
+  "hk.s2": "./assets/games/homerunking/ko_2.jpg",
+  "hk.s3": "./assets/games/homerunking/ko_3.jpg"
 };

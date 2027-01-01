@@ -1,7 +1,7 @@
 // en-SG 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["en-SG"] = {
   "meta.title": "YongGames | Indie Game Studio",
-  "meta.description": "YongGames is an indie game studio making fun games that keep you saying \"just one more round.\" Featured titles: Typing Clash, Gladiator Guild Manager, Don't Watch Ads, Puzzle Duel, Lucky Tower Poker Defense, Hero Sling: Fly, Hero, Lucky Slayer, Hero Road.",
+  "meta.description": "YongGames is an indie game studio making fun games that keep you saying \"just one more round.\" Featured titles: Typing Clash, Gladiator Guild Manager, Don't Watch Ads, Puzzle Duel, Lucky Tower Poker Defense, Hero Sling: Fly, Hero, Lucky Slayer, Hero Road, Tomorrow's Home Run King.",
   "brand": "YongGames",
   "nav.home": "YongGames home",
   "nav.games": "Games",
@@ -97,5 +97,13 @@
   "hr.tagline": "Turn on AUTO and the hunt begins!",
   "hr.desc": "Tap AUTO and your hero hunts on their own! Pick a Knight, Elf, Wizard or Assassin, enchant your gear, beat field bosses and collect transformations and magic pets.",
   "hr.genre": "Idle Auto-Hunt RPG",
-  "hr.img": "./assets/games/heroroad/en-US.jpg"
+  "hr.img": "./assets/games/heroroad/en-US.jpg",
+  "tag.sports": "Sports",
+  "hk.title": "Tomorrow's Home Run King",
+  "hk.tagline": "One swing to the edge of the universe!",
+  "hk.desc": "Just nail the timing! A 3D home run game anyone can pick up. Tap the moment the pitch crosses the plate. Hit it just right and \"PERFECT!\" lights up while the crowd goes wild.",
+  "hk.genre": "Baseball home run game",
+  "hk.s1": "./assets/games/homerunking/en_1.jpg",
+  "hk.s2": "./assets/games/homerunking/en_2.jpg",
+  "hk.s3": "./assets/games/homerunking/en_3.jpg"
 };

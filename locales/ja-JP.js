@@ -1,7 +1,7 @@
 // ja-JP 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["ja-JP"] = {
   "meta.title": "YongGames | インディーゲームスタジオ",
-  "meta.description": "YongGamesは「あと1回だけ！」が止まらない、楽しいゲームを作るインディーゲームスタジオです。代表作：Typing Clash、剣闘士ギルド育成、広告を見ないで、Puzzle Duel、運ゲー塔ポーカーディフェンス、勇者スリング: 飛べヒーロー、豪運勇者、ヒーローロード。",
+  "meta.description": "YongGamesは「あと1回だけ！」が止まらない、楽しいゲームを作るインディーゲームスタジオです。代表作：Typing Clash、剣闘士ギルド育成、広告を見ないで、Puzzle Duel、運ゲー塔ポーカーディフェンス、勇者スリング: 飛べヒーロー、豪運勇者、ヒーローロード、明日のホームラン王。",
   "brand": "YongGames",
   "nav.home": "YongGames ホーム",
   "nav.games": "ゲーム",
@@ -97,5 +97,13 @@
   "hr.tagline": "AUTOで狩りスタート！",
   "hr.desc": "AUTOを押せば、ヒーローが自動で狩りをしてくれます！騎士・エルフ・魔法使い・アサシンから選び、装備を強化し、フィールドボスを倒して、変身と魔法人形を集めよう。",
   "hr.genre": "放置系オート狩りRPG",
-  "hr.img": "./assets/games/heroroad/ja-JP.jpg"
+  "hr.img": "./assets/games/heroroad/ja-JP.jpg",
+  "tag.sports": "スポーツ",
+  "hk.title": "明日のホームラン王",
+  "hk.tagline": "ひと振りで宇宙の果てまで！",
+  "hk.desc": "タイミングを合わせるだけ！誰でもすぐ遊べる3Dホームランゲーム。飛んでくるボールがホームベースに来た瞬間にタップ。ジャストタイミングなら「PERFECT!」が炸裂して、スタンドは大歓声！",
+  "hk.genre": "野球ホームランゲーム",
+  "hk.s1": "./assets/games/homerunking/en_1.jpg",
+  "hk.s2": "./assets/games/homerunking/en_2.jpg",
+  "hk.s3": "./assets/games/homerunking/en_3.jpg"
 };

@@ -1,7 +1,7 @@
 // it 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["it"] = {
   "meta.title": "YongGames | Studio di giochi indie",
-  "meta.description": "YongGames è uno studio di giochi indie che crea giochi divertenti che ti fanno dire \"dai, ancora una partita\". Titoli in evidenza: Typing Clash, Gilda dei Gladiatori Manager, Non guardare le pubblicità, Puzzle Duel, Torre Fortunata: Poker Defense, Eroe Fionda: Vola, eroe, Lucky Slayer, Hero Road.",
+  "meta.description": "YongGames è uno studio di giochi indie che crea giochi divertenti che ti fanno dire \"dai, ancora una partita\". Titoli in evidenza: Typing Clash, Gilda dei Gladiatori Manager, Non guardare le pubblicità, Puzzle Duel, Torre Fortunata: Poker Defense, Eroe Fionda: Vola, eroe, Lucky Slayer, Hero Road, Il Prossimo Re dei Fuoricampo.",
   "brand": "YongGames",
   "nav.home": "Home di YongGames",
   "nav.games": "Giochi",
@@ -97,5 +97,13 @@
   "hr.tagline": "Attiva AUTO e la caccia comincia!",
   "hr.desc": "Tocca AUTO e il tuo eroe caccia da solo! Scegli tra Cavaliere, Elfo, Mago e Assassino, incanta l'equipaggiamento, batti i boss di campo e colleziona trasformazioni e bambole magiche.",
   "hr.genre": "RPG idle con caccia automatica",
-  "hr.img": "./assets/games/heroroad/it-IT.jpg"
+  "hr.img": "./assets/games/heroroad/it-IT.jpg",
+  "tag.sports": "Sport",
+  "hk.title": "Il Prossimo Re dei Fuoricampo",
+  "hk.tagline": "Un colpo ai confini dell’universo!",
+  "hk.desc": "Basta azzeccare il tempismo! Un gioco di fuoricampo in 3D alla portata di tutti. Tocca nell’istante in cui la palla passa sopra casa base. Se il tempismo è perfetto compare \"PERFECT!\" e il pubblico va in delirio.",
+  "hk.genre": "Gioco di fuoricampo (baseball)",
+  "hk.s1": "./assets/games/homerunking/en_1.jpg",
+  "hk.s2": "./assets/games/homerunking/en_2.jpg",
+  "hk.s3": "./assets/games/homerunking/en_3.jpg"
 };

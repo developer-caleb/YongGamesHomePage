@@ -1,7 +1,7 @@
 // de 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["de"] = {
   "meta.title": "YongGames | Indie-Gamestudio",
-  "meta.description": "YongGames ist ein Indie-Gamestudio, das spaßige Spiele macht, bei denen du immer wieder sagst: „Nur noch eine Runde!“ Unsere Highlights: Typing Clash, Gladiatorengilde Manager, Schau keine Werbung, Puzzle Duel, Glücksturm Poker Defense, Helden-Schleuder: Flieg, Held, Lucky Slayer, Hero Road.",
+  "meta.description": "YongGames ist ein Indie-Gamestudio, das spaßige Spiele macht, bei denen du immer wieder sagst: „Nur noch eine Runde!“ Unsere Highlights: Typing Clash, Gladiatorengilde Manager, Schau keine Werbung, Puzzle Duel, Glücksturm Poker Defense, Helden-Schleuder: Flieg, Held, Lucky Slayer, Hero Road, Der nächste Homerun-König.",
   "brand": "YongGames",
   "nav.home": "YongGames Startseite",
   "nav.games": "Spiele",
@@ -97,5 +97,13 @@
   "hr.tagline": "AUTO an und die Jagd beginnt!",
   "hr.desc": "Tippe auf AUTO und dein Held jagt ganz von allein! Wähle Ritter, Elfe, Magier oder Assassine, verzaubere deine Ausrüstung, besiege Feldbosse und sammle Verwandlungen und Magische Puppen.",
   "hr.genre": "Idle-RPG mit Auto-Jagd",
-  "hr.img": "./assets/games/heroroad/de-DE.jpg"
+  "hr.img": "./assets/games/heroroad/de-DE.jpg",
+  "tag.sports": "Sport",
+  "hk.title": "Der nächste Homerun-König",
+  "hk.tagline": "Ein Schlag bis ans Ende des Universums!",
+  "hk.desc": "Nur das Timing muss stimmen! Ein 3D-Homerun-Spiel, das jeder sofort draufhat. Tippe genau in dem Moment, in dem der Ball bei dir ankommt. Triffst du perfekt, leuchtet „PERFECT!“ auf und das Publikum tobt.",
+  "hk.genre": "Baseball-Homerun-Spiel",
+  "hk.s1": "./assets/games/homerunking/en_1.jpg",
+  "hk.s2": "./assets/games/homerunking/en_2.jpg",
+  "hk.s3": "./assets/games/homerunking/en_3.jpg"
 };

@@ -1,7 +1,7 @@
 // hi 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["hi"] = {
   "meta.title": "YongGames | इंडी गेम स्टूडियो",
-  "meta.description": "YongGames एक इंडी गेम स्टूडियो है जो ऐसे मज़ेदार गेम बनाता है कि आप कहेंगे \"बस एक राउंड और!\" हमारे खास गेम: Typing Clash, ग्लेडिएटर गिल्ड मैनेजर, विज्ञापन मत देखो, Puzzle Duel, लकी टावर पोकर डिफ़ेंस, हीरो गुलेल: उड़ जा हीरो, Lucky Slayer, हीरो रोड।",
+  "meta.description": "YongGames एक इंडी गेम स्टूडियो है जो ऐसे मज़ेदार गेम बनाता है कि आप कहेंगे \"बस एक राउंड और!\" हमारे खास गेम: Typing Clash, ग्लेडिएटर गिल्ड मैनेजर, विज्ञापन मत देखो, Puzzle Duel, लकी टावर पोकर डिफ़ेंस, हीरो गुलेल: उड़ जा हीरो, Lucky Slayer, हीरो रोड, अगला होम रन किंग।",
   "brand": "YongGames",
   "nav.home": "YongGames होम",
   "nav.games": "गेम्स",
@@ -97,5 +97,13 @@
   "hr.tagline": "AUTO चालू करें, शिकार शुरू!",
   "hr.desc": "AUTO दबाइए और हीरो अपने आप शिकार करेगा! नाइट, परी, जादूगर या हत्यारा चुनें, गियर एन्हांस करें, फ़ील्ड बॉस हराएँ और ट्रांसफ़ॉर्मेशन व जादुई गुड़िया इकट्ठा करें।",
   "hr.genre": "आइडल ऑटो हंट RPG",
-  "hr.img": "./assets/games/heroroad/hi-IN.jpg"
+  "hr.img": "./assets/games/heroroad/hi-IN.jpg",
+  "tag.sports": "स्पोर्ट्स",
+  "hk.title": "अगला होम रन किंग",
+  "hk.tagline": "एक शॉट में ब्रह्मांड के छोर तक!",
+  "hk.desc": "बस टाइमिंग सही बैठाइए! एक 3D होम रन गेम जिसे कोई भी आसानी से खेल सकता है। जैसे ही गेंद आपके पास पहुँचे, स्क्रीन पर टैप करें। टाइमिंग एकदम सही बैठी तो \"PERFECT!\" चमक उठता है और पूरा स्टेडियम झूम उठता है।",
+  "hk.genre": "बेसबॉल होम रन गेम",
+  "hk.s1": "./assets/games/homerunking/en_1.jpg",
+  "hk.s2": "./assets/games/homerunking/en_2.jpg",
+  "hk.s3": "./assets/games/homerunking/en_3.jpg"
 };

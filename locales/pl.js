@@ -1,7 +1,7 @@
 // pl 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["pl"] = {
   "meta.title": "YongGames | Niezależne studio gier",
-  "meta.description": "YongGames to niezależne studio tworzące wesołe gry, przy których mówisz „jeszcze tylko jedna runda!”. Nasze tytuły: Typing Clash, Gildia Gladiatorów: Manager, Nie oglądaj reklam, Puzzle Duel, Szczęśliwa Wieża: Poker Defense, Bohater z procy: Leć wysoko, Lucky Slayer, Hero Road.",
+  "meta.description": "YongGames to niezależne studio tworzące wesołe gry, przy których mówisz „jeszcze tylko jedna runda!”. Nasze tytuły: Typing Clash, Gildia Gladiatorów: Manager, Nie oglądaj reklam, Puzzle Duel, Szczęśliwa Wieża: Poker Defense, Bohater z procy: Leć wysoko, Lucky Slayer, Hero Road, Przyszły Król Home Runów.",
   "brand": "YongGames",
   "nav.home": "Strona główna YongGames",
   "nav.games": "Gry",
@@ -97,5 +97,13 @@
   "hr.tagline": "Włącz AUTO i ruszaj na łowy!",
   "hr.desc": "Dotknij AUTO, a twój bohater zapoluje sam! Wybierz Rycerza, Elfa, Maga lub Zabójcę, ulepszaj ekwipunek, pokonuj bossów polowych i zbieraj przemiany oraz magiczne laleczki.",
   "hr.genre": "Idle RPG z automatycznym polowaniem",
-  "hr.img": "./assets/games/heroroad/pl-PL.jpg"
+  "hr.img": "./assets/games/heroroad/pl-PL.jpg",
+  "tag.sports": "Sport",
+  "hk.title": "Przyszły Król Home Runów",
+  "hk.tagline": "Jeden zamach po kres wszechświata!",
+  "hk.desc": "Wystarczy wyczuć moment! Gra 3D o home runach, którą ogarnie każdy. Dotknij ekranu dokładnie wtedy, gdy piłka do ciebie doleci. Trafisz idealnie — rozbłyśnie „PERFECT!”, a trybuny oszaleją.",
+  "hk.genre": "Baseballowa gra o home runach",
+  "hk.s1": "./assets/games/homerunking/en_1.jpg",
+  "hk.s2": "./assets/games/homerunking/en_2.jpg",
+  "hk.s3": "./assets/games/homerunking/en_3.jpg"
 };

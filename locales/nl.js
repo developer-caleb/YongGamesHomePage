@@ -1,7 +1,7 @@
 // nl 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["nl"] = {
   "meta.title": "YongGames | Indie-gamestudio",
-  "meta.description": "YongGames is een indie-gamestudio die leuke games maakt waarbij je steeds zegt: \"nog één potje.\" Uitgelichte titels: Typing Clash, Gladiatorengilde Manager, Kijk geen reclame, Puzzle Duel, Lucky Tower Poker Defense, Katapultheld: Vlieg, held, Lucky Slayer, Hero Road.",
+  "meta.description": "YongGames is een indie-gamestudio die leuke games maakt waarbij je steeds zegt: \"nog één potje.\" Uitgelichte titels: Typing Clash, Gladiatorengilde Manager, Kijk geen reclame, Puzzle Duel, Lucky Tower Poker Defense, Katapultheld: Vlieg, held, Lucky Slayer, Hero Road, De volgende Homerunkoning.",
   "brand": "YongGames",
   "nav.home": "YongGames home",
   "nav.games": "Games",
@@ -97,5 +97,13 @@
   "hr.tagline": "Zet AUTO aan en de jacht begint!",
   "hr.desc": "Tik op AUTO en je held jaagt helemaal vanzelf! Kies Ridder, Elf, Tovenaar of Sluipmoordenaar, betover je uitrusting, versla veldbazen en verzamel transformaties en magische poppen.",
   "hr.genre": "Idle auto-jacht RPG",
-  "hr.img": "./assets/games/heroroad/nl-NL.jpg"
+  "hr.img": "./assets/games/heroroad/nl-NL.jpg",
+  "tag.sports": "Sport",
+  "hk.title": "De volgende Homerunkoning",
+  "hk.tagline": "Eén klap tot de rand van het heelal!",
+  "hk.desc": "Alleen de timing telt! Een 3D-homerungame die iedereen meteen onder de knie heeft. Tik precies op het moment dat de bal bij je aankomt. Raak je hem perfect, dan knalt “PERFECT!” in beeld en gaat het publiek uit zijn dak.",
+  "hk.genre": "Honkbal-homerungame",
+  "hk.s1": "./assets/games/homerunking/en_1.jpg",
+  "hk.s2": "./assets/games/homerunking/en_2.jpg",
+  "hk.s3": "./assets/games/homerunking/en_3.jpg"
 };

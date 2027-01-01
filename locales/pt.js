@@ -1,7 +1,7 @@
 // pt 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["pt"] = {
   "meta.title": "YongGames | Estúdio de jogos indie",
-  "meta.description": "A YongGames é um estúdio indie que cria jogos divertidos daqueles que te fazem dizer \"só mais uma partida!\". Destaques: Typing Clash, Gestor da Guilda de Gladiadores, Não Vejas Anúncios, Puzzle Duel, Póquer da Sorte: Defesa de Torres, Herói Fisga: Voa, herói, Lucky Slayer, Hero Road.",
+  "meta.description": "A YongGames é um estúdio indie que cria jogos divertidos daqueles que te fazem dizer \"só mais uma partida!\". Destaques: Typing Clash, Gestor da Guilda de Gladiadores, Não Vejas Anúncios, Puzzle Duel, Póquer da Sorte: Defesa de Torres, Herói Fisga: Voa, herói, Lucky Slayer, Hero Road, O Próximo Rei do Home Run.",
   "brand": "YongGames",
   "nav.home": "Página inicial da YongGames",
   "nav.games": "Jogos",
@@ -97,5 +97,13 @@
   "hr.tagline": "Liga o AUTO e começa a caçada!",
   "hr.desc": "Toca em AUTO e o teu herói caça sozinho! Escolhe Cavaleiro, Elfo, Mago ou Assassino, melhora o equipamento, vence os chefes de campo e coleciona transformações e mascotes mágicas.",
   "hr.genre": "RPG idle de caça automática",
-  "hr.img": "./assets/games/heroroad/pt-PT.jpg"
+  "hr.img": "./assets/games/heroroad/pt-PT.jpg",
+  "tag.sports": "Desporto",
+  "hk.title": "O Próximo Rei do Home Run",
+  "hk.tagline": "Uma tacada até ao fim do universo!",
+  "hk.desc": "Basta acertar no momento certo! Um jogo de home run em 3D que qualquer pessoa consegue jogar. Toca no instante em que a bola chegar a ti. Acertaste em cheio? Aparece \"PERFECT!\" e o público vai à loucura.",
+  "hk.genre": "Jogo de home run de basebol",
+  "hk.s1": "./assets/games/homerunking/en_1.jpg",
+  "hk.s2": "./assets/games/homerunking/en_2.jpg",
+  "hk.s3": "./assets/games/homerunking/en_3.jpg"
 };

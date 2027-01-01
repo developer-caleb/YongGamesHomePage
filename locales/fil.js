@@ -1,7 +1,7 @@
 // fil 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["fil"] = {
   "meta.title": "YongGames | Indie Game Studio",
-  "meta.description": "Ang YongGames ay isang indie game studio na gumagawa ng masasayang laro na mapapasabi ka ng \"isa pang round!\" Mga tampok na laro: Typing Clash, Gladiator Guild Manager, Huwag Manood ng Ads, Puzzle Duel, Lucky Tower Poker Defense, Bayaning Tirador: Lumipad ka, Lucky Slayer, Hero Road.",
+  "meta.description": "Ang YongGames ay isang indie game studio na gumagawa ng masasayang laro na mapapasabi ka ng \"isa pang round!\" Mga tampok na laro: Typing Clash, Gladiator Guild Manager, Huwag Manood ng Ads, Puzzle Duel, Lucky Tower Poker Defense, Bayaning Tirador: Lumipad ka, Lucky Slayer, Hero Road, Susunod na Hari ng Home Run.",
   "brand": "YongGames",
   "nav.home": "Home ng YongGames",
   "nav.games": "Mga Laro",
@@ -97,5 +97,13 @@
   "hr.tagline": "Buksan ang AUTO at simulan ang pangangaso!",
   "hr.desc": "Pindutin ang AUTO at kusang mangangaso ang bayani mo! Pumili ng Kabalyero, Elf, Salamangkero o Assassin, i-enchant ang gear, talunin ang mga field boss, at mangolekta ng mga transformation at mahiwagang manika.",
   "hr.genre": "Idle auto-hunt RPG",
-  "hr.img": "./assets/games/heroroad/fil.jpg"
+  "hr.img": "./assets/games/heroroad/fil.jpg",
+  "tag.sports": "Sports",
+  "hk.title": "Susunod na Hari ng Home Run",
+  "hk.tagline": "Isang palo, abot dulo ng universe!",
+  "hk.desc": "Timing lang ang kailangan! Isang 3D home run game na kayang laruin ng kahit sino. I-tap sa mismong sandaling dumaan ang bola sa plate. Kapag sakto ang timing, lalabas ang \"PERFECT!\" at magwawala ang crowd.",
+  "hk.genre": "Baseball home run game",
+  "hk.s1": "./assets/games/homerunking/en_1.jpg",
+  "hk.s2": "./assets/games/homerunking/en_2.jpg",
+  "hk.s3": "./assets/games/homerunking/en_3.jpg"
 };

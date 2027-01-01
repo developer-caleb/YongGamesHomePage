@@ -1,7 +1,7 @@
 // zh-TW 번역 — 키는 ko.js 기준
 (window.YG_I18N = window.YG_I18N || {})["zh-TW"] = {
   "meta.title": "YongGames | 獨立遊戲工作室",
-  "meta.description": "YongGames 是一間獨立遊戲工作室，專做讓人忍不住「再玩一局」的好玩遊戲。代表作：Typing Clash、培育劍鬥士公會、別看廣告、Puzzle Duel、好運塔防：撲克守衛戰、勇者彈弓：飛吧英雄、歐皇勇者、英雄之路。",
+  "meta.description": "YongGames 是一間獨立遊戲工作室，專做讓人忍不住「再玩一局」的好玩遊戲。代表作：Typing Clash、培育劍鬥士公會、別看廣告、Puzzle Duel、好運塔防：撲克守衛戰、勇者彈弓：飛吧英雄、歐皇勇者、英雄之路、明日的全壘打王。",
   "brand": "YongGames",
   "nav.home": "YongGames 首頁",
   "nav.games": "遊戲",
@@ -97,5 +97,13 @@
   "hr.tagline": "開啟AUTO，狩獵開始！",
   "hr.desc": "點一下AUTO，英雄就會自動狩獵！從騎士、精靈、法師、刺客中選擇一個，強化裝備、擊敗野外BOSS，收集變身與魔法玩偶。",
   "hr.genre": "放置自動狩獵RPG",
-  "hr.img": "./assets/games/heroroad/zh-TW.jpg"
+  "hr.img": "./assets/games/heroroad/zh-TW.jpg",
+  "tag.sports": "運動",
+  "hk.title": "明日的全壘打王",
+  "hk.tagline": "一棒轟到宇宙盡頭！",
+  "hk.desc": "抓準時機就搞定！人人都能輕鬆上手的 3D 全壘打遊戲。在球飛到本壘板的瞬間點一下螢幕。時機完美就會跳出「PERFECT!」，全場觀眾為你瘋狂！",
+  "hk.genre": "棒球全壘打遊戲",
+  "hk.s1": "./assets/games/homerunking/en_1.jpg",
+  "hk.s2": "./assets/games/homerunking/en_2.jpg",
+  "hk.s3": "./assets/games/homerunking/en_3.jpg"
 };
